@@ -1,0 +1,51 @@
+name: Daily audio picks
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 11:00 UTC daily (6am US Eastern). Adjust to taste.
+  workflow_dispatch: {}     # "Run workflow" button for manual runs
+
+permissions:
+  contents: write           # commit the feed + upload audio to the release
+
+concurrency:
+  group: daily-picks
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+
+      - name: Optional YouTube cookies
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        if: env.YT_COOKIES != ''
+        run: printf '%s' "$YT_COOKIES" > "$RUNNER_TEMP/yt_cookies.txt"
+
+      - name: Pick and publish
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          YT_COOKIES_FILE: ${{ runner.temp }}/yt_cookies.txt
+        run: python -m curator.main
+
+      - name: Commit updated feed
+        run: |
+          git config user.name "audio-curator-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs state
+          git diff --cached --quiet || git commit -m "Daily picks $(date -u +%F)"
+          git push

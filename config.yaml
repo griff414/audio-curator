@@ -1,0 +1,64 @@
+# Audio Curator config. Edit freely; the bot reads this on every run.
+
+# Describe yourself in plain English. Claude scores each candidate against this.
+profile: |
+  I listen in the car, on commutes of roughly 20-45 minutes.
+  I want to keep up with the news, AI and tech, business and investing,
+  and good culture/ideas content (science, history, great interviews).
+  For news I want analysis and context, not a headline recap.
+  I like substance over hype: deeply reported stories, real experts, smart
+  debates, not generic listicles or clickbait. Shows I love: Search Engine,
+  Odd Lots, Acquired. Skip DTC/e-commerce marketing and agency content.
+  Audio must make sense without visuals.
+
+picks_per_day: 8          # how many new items land in the feed each day
+max_age_days: 4           # ignore anything published longer ago than this
+min_minutes: 4            # skip very short clips
+max_minutes: 120          # skip marathons
+feed_retention_days: 21   # how long items stay in the feed
+
+# Model used to pick. Opus 5.5 is the default; change to claude-sonnet-5-5 to cut cost.
+model: claude-opus-5-5
+
+# Shows you already love. The bot checks their latest episodes every run.
+favorite_podcasts:
+  - Acquired
+  - Hard Fork
+  - The Intelligence from The Economist
+  - Search Engine
+  - My First Million
+  - Lex Fridman Podcast
+  - Odd Lots
+  - How I Built This
+
+# Apple Podcasts charts to scan for trending shows (genre ids from Apple).
+chart_genres:
+  Business: 1321
+  Technology: 1318
+  Society & Culture: 1324
+  Science: 1533
+  History: 1487
+chart_top_n: 15   # top N shows per chart
+
+# Free-text searches run against podcast episodes (and YouTube, if youtube_search is on).
+search_terms:
+  - AI news this week
+  - AI startups
+  - markets and economy this week
+
+# Also search YouTube for the terms above. Off by default: results skew to hype channels.
+youtube_search: false
+
+# YouTube channels to always check (use the @handle).
+youtube_channels:
+  - "@AcquiredFM"
+  - "@hardfork"
+  - "@MyFirstMillionPod"
+  - "@AllInPodcast"
+  - "@DwarkeshPatel"
+  - "@lexfridman"
+  - "@CNBC"
+  - "@20VC"
+
+# The feed's title as it shows in your podcast app.
+feed_title: "Daily Drive"
