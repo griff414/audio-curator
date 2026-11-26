@@ -1,0 +1,86 @@
+name: Add to feed
+
+# Two ways in:
+#  1. Open an issue whose title or body contains a link (only the repo owner's issues count).
+#  2. Actions -> "Add to feed" -> Run workflow, or the API (for an iOS Shortcut).
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link to add (YouTube, Apple Podcasts, .mp3...)"
+        required: true
+      note:
+        description: "Optional note shown in the episode's show notes"
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-picks        # same group as the daily run, so they never push at once
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: github.event_name == 'workflow_dispatch' || github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+
+      - name: Optional YouTube cookies
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        if: env.YT_COOKIES != ''
+        run: printf '%s' "$YT_COOKIES" > "$RUNNER_TEMP/yt_cookies.txt"
+
+      - name: Add it
+        id: add
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_COOKIES_FILE: ${{ runner.temp }}/yt_cookies.txt
+          # Passed through env, never interpolated into the script.
+          IN_URL: ${{ inputs.url }}
+          IN_NOTE: ${{ inputs.note }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if [ -n "$IN_URL" ]; then
+            python -m curator.add "$IN_URL" --note "$IN_NOTE" | tee "$RUNNER_TEMP/added.txt"
+          else
+            python -m curator.add "$ISSUE_TITLE $ISSUE_BODY" | tee "$RUNNER_TEMP/added.txt"
+          fi
+
+      - name: Commit updated feed
+        run: |
+          git config user.name "audio-curator-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs state
+          git diff --cached --quiet || git commit -m "Add to feed: $(head -c 80 "$RUNNER_TEMP/added.txt")"
+          git pull --rebase -q && git push
+
+      - name: Close the issue
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+          OK: ${{ job.status }}
+        run: |
+          if [ "$OK" = "success" ]; then
+            gh issue close "$N" -R "$GITHUB_REPOSITORY" -c "Added: $(cat "$RUNNER_TEMP/added.txt"). It'll show up in your podcast app on the next refresh."
+          else
+            gh issue comment "$N" -R "$GITHUB_REPOSITORY" -b "Couldn't add this. See the run log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi

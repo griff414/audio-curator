@@ -48,4 +48,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A docs state
           git diff --cached --quiet || git commit -m "Daily picks $(date -u +%F)"
-          git push
+          git pull --rebase -q && git push

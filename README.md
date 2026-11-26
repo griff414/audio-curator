@@ -38,6 +38,24 @@ Each episode's show notes start with **Why:**, Claude's reason for picking it.
    - **Pocket Casts**: Discover → paste the URL in search
    - **Apple Podcasts** (Mac): File → Follow a Show by URL… (syncs to your iPhone)
 
+## Add something yourself
+
+Found a speech or episode you want to hear later? Send the link to the bot, and in about
+two minutes it's in the feed. Manual adds skip Claude, so they're free.
+
+It accepts YouTube (and most video sites: Vimeo, X, SoundCloud…), Apple Podcasts episode
+links and direct `.mp3`/`.m4a` links.
+
+- **Open an issue** in the repo with the link in the title. Anything else you write
+  becomes the episode's note. The bot adds it and closes the issue. Only issues you open
+  count. Issues on a public repo are public, so don't put anything personal in them.
+- **One tap from the share sheet (iPhone):** make a Shortcut that receives URLs from the
+  share sheet, URL-encodes the input, and opens
+  `https://github.com/<you>/<repo>/issues/new?title=<encoded URL>`. Then tap
+  *Submit* on GitHub.
+- **Actions tab:** *Add to feed* → *Run workflow* → paste the link.
+- **Locally:** `.venv/bin/python -m curator.add "<url>" --note "why"`.
+
 ## Tuning
 
 Everything lives in [`config.yaml`](config.yaml): your profile in plain English,
