@@ -50,6 +50,14 @@ def run(dry_run: bool) -> None:
     state = load_state()
     now = datetime.now(timezone.utc)
 
+    # Scheduled runs fire more than once a day as a backup (GitHub sometimes drops
+    # them), so skip if today's picks are already in. Manual runs always go ahead.
+    if os.environ.get("ONLY_ONCE_A_DAY") and any(
+            it["kind"] != "manual" and it["added"][:10] == now.date().isoformat()
+            for it in state["feed"]):
+        log.info("Today's picks are already in; nothing to do.")
+        return
+
     cands, headlines = sources.gather(cfg)
     fresh = [c for c in cands if c.id not in state["delivered"]]
     log.info("%d candidates after filters, %d not yet delivered, %d headlines",

@@ -2,7 +2,11 @@ name: Daily audio picks
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # 11:00 UTC daily (6am US Eastern). Adjust to taste.
+    # GitHub sometimes delays or drops scheduled runs, especially on the hour, so
+    # aim for odd minutes and add backups. Backups do nothing once today's picks are in.
+    - cron: "17 10 * * *"   # 10:17 UTC (5:17am US Eastern)
+    - cron: "43 11 * * *"   # backup
+    - cron: "29 13 * * *"   # backup
   workflow_dispatch: {}     # "Run workflow" button for manual runs
 
 permissions:
@@ -40,6 +44,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           YT_COOKIES_FILE: ${{ runner.temp }}/yt_cookies.txt
+          ONLY_ONCE_A_DAY: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: python -m curator.main
 
       - name: Commit updated feed
