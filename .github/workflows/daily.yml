@@ -7,7 +7,12 @@ on:
     - cron: "17 10 * * *"   # 10:17 UTC (5:17am US Eastern)
     - cron: "43 11 * * *"   # backup
     - cron: "29 13 * * *"   # backup
-  workflow_dispatch: {}     # "Run workflow" button for manual runs
+  workflow_dispatch:        # "Run workflow" button, and the Mac backup trigger
+    inputs:
+      only_once_a_day:
+        description: "Skip if today's picks are already in"
+        type: boolean
+        default: false
 
 permissions:
   contents: write           # commit the feed + upload audio to the release
@@ -44,7 +49,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           YT_COOKIES_FILE: ${{ runner.temp }}/yt_cookies.txt
-          ONLY_ONCE_A_DAY: ${{ github.event_name == 'schedule' && '1' || '' }}
+          ONLY_ONCE_A_DAY: ${{ (github.event_name == 'schedule' || inputs.only_once_a_day) && '1' || '' }}
         run: python -m curator.main
 
       - name: Commit updated feed
