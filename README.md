@@ -74,6 +74,17 @@ export ANTHROPIC_API_KEY=...
 .venv/bin/python -m curator.main --dry-run   # print today's picks without changing anything
 ```
 
+## Backup trigger from a Mac
+
+GitHub's scheduler is unreliable and sometimes never fires for a repo. As a backup, a
+launchd job on a Mac runs [`scripts/mac-trigger.sh`](scripts/mac-trigger.sh) at 5:00am
+local time. If the Mac is asleep then, the job runs when it wakes. The script uses the
+Mac's `gh` sign-in to start the workflow with `only_once_a_day`, so the run does nothing
+if today's picks are already in. The job lives in
+`~/Library/LaunchAgents/com.audio-curator.trigger.plist` and logs to
+`~/Library/Logs/audio-curator-trigger.log`. To remove it:
+`launchctl bootout gui/$(id -u)/com.audio-curator.trigger` and delete the plist.
+
 ## Known limitation: YouTube blocking
 
 YouTube sometimes blocks downloads from cloud servers ("Sign in to confirm you're not a
