@@ -14,7 +14,7 @@ log = logging.getLogger(__name__)
 
 class Pick(BaseModel):
     ref: int = Field(description="The [n] number of the chosen candidate")
-    why: str = Field(description="One or two sentences, written to the listener, on why this is worth their drive")
+    why: str = Field(description="The hook in at most 80 characters, so it fits two lines on a phone. A fragment, not a sentence: no 'This episode', no show or host names already in the title. E.g. 'How El Niño ripples from Peru\'s anchovies to your grocery bill'")
     topic: str = Field(description="Short topic label, e.g. 'DTC marketing', 'AI', 'News'")
 
 

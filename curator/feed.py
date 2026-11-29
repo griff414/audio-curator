@@ -23,7 +23,7 @@ def write_feed(items: list[dict], cfg: dict, base_url: str, out: Path) -> None:
     for it in sorted(items, key=lambda x: x["added"], reverse=True):
         added = datetime.fromisoformat(it["added"])
         mins = int((it.get("minutes") or 0) * 60)
-        notes = (f"Why: {it['why']}\n\nFrom: {it['show']}  ·  Topic: {it['topic']}\n"
+        notes = (f"{it['why']}\n\nFrom: {it['show']}  ·  Topic: {it['topic']}\n"
                  f"Original: {it['page_url']}\n\n{it.get('description', '')[:1500]}")
         entries.append(f"""    <item>
       <title>{escape(it['title'])}</title>
