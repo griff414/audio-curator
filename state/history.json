@@ -223,6 +223,38 @@
     "36c89984c2c51a70": {
       "title": "The Vergecast: Newsletters aren't dead, but email might be",
       "added": "2026-12-02T01:16:59.208709+00:00"
+    },
+    "f09c2ff275555c34": {
+      "title": "Planet Money: Remembering Warren Buffett\u2019s big bet",
+      "added": "2026-12-02T08:03:59.864666+00:00"
+    },
+    "f1332b95529d322e": {
+      "title": "Prof G Markets: Nvidia Is About To Clean House \u2014 Is Jensen Huang Safe?",
+      "added": "2026-12-02T08:04:00.864666+00:00"
+    },
+    "858ade1a5c63204d": {
+      "title": "The Prof G Pod with Scott Galloway: Adam Grant on What AI Is Teaching Students About Cheating",
+      "added": "2026-12-02T08:04:01.864666+00:00"
+    },
+    "c7a4c023607ee0ed": {
+      "title": "Short Wave: Could we treat cancer with personalized vaccines?",
+      "added": "2026-12-02T08:04:02.864666+00:00"
+    },
+    "307287e0fdd1eeca": {
+      "title": "Behind the Bastards: Part One: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+      "added": "2026-12-02T08:04:03.864666+00:00"
+    },
+    "4b5865929c7f80d8": {
+      "title": "Science Friday: Meteorologists as messengers of climate change",
+      "added": "2026-12-02T08:04:04.864666+00:00"
+    },
+    "12a4f9bd6a9ad10c": {
+      "title": "The Vergecast: The best and worst of tech in 2026",
+      "added": "2026-12-02T08:04:05.864666+00:00"
+    },
+    "b17f694a4567c9eb": {
+      "title": "The Ancients: Battle of Plataea: Sparta's Finest Hour?",
+      "added": "2026-12-02T08:04:06.864666+00:00"
     }
   },
   "feed": [
@@ -1065,6 +1097,126 @@
       "why": "AI agents and slop are reshaping the inbox as Substack changes course",
       "topic": "Tech",
       "added": "2026-12-02T01:16:59.208709+00:00"
+    },
+    {
+      "id": "f09c2ff275555c34",
+      "kind": "podcast",
+      "title": "Remembering Warren Buffett\u2019s big bet",
+      "show": "Planet Money",
+      "minutes": 21.133333333333333,
+      "description": "Warren Buffett has died. And at <em>Planet Money</em>, we\u2019re remembering a bet he once made. <br /><br />Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there\u2019s that bet. <br /><br />In 2006, Buffett bet a million dollars that over ten years, his investment in the most brainless, boring fund would do better than the investment of some of the smartest hedge fund managers in the world.<br /><br />We talked about it in a show that <a href=\"https://www.npr.org/sections/money/2016/03/04/469247400/episode-688-brilliant-vs-boring\" target=\"_blank\">first aired in 2016</a>, hosted by Jacob Goldstein and David Kestenbaum. We\u2019ll tell you how that bet turned out at the end of the show.<br /><br /><em>Read: </em><br />\u2022 Our book: <a href=\"https://lnk.to/i3AukBdD\" target=\"_blank\">Planet Money: A Guide to the Economic Forces That Shape Your Life</a> <br />\u2022 Our weekly longform <a href=\"https://n.pr/3zrFvUB\" target=\"_blank\">Planet Money newsletter</a><br />\u2022 Our weekly <a href=\"https://www.npr.org/newsletter/indicator\" target=\"_blank\">Indicator round-up newsletter</a><br /><br /><em>Follow: </em><br />\u2022 <a href=\"https://n.pr/3FqLuws\" target=\"_blank\">Instagram</a><br />\u2022 <a href=\"https://n.pr/3sGZdrq\" target=\"_blank\">TikTok</a><br />\u2022 <a href=\"https://lnk.to/iCVDaW3C\" target=\"_blank\">YouTube</a><br />\u2022 <a href=\"https://n.pr/3h92GwS\" target=\"_blank\">Facebook</a><br /><br /><em>Support pu\u2026",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+      "page_url": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
+      "image": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "bytes": 0,
+      "why": "Warren Buffett has died \u2014 revisiting his famous bet against hedge funds",
+      "topic": "Investing",
+      "added": "2026-12-02T08:03:59.864666+00:00"
+    },
+    {
+      "id": "f1332b95529d322e",
+      "kind": "podcast",
+      "title": "Nvidia Is About To Clean House \u2014 Is Jensen Huang Safe?",
+      "show": "Prof G Markets",
+      "minutes": 31.666666666666668,
+      "description": "Ed Elson is joined by Rohan Goswami to discuss Semafor\u2019s scoop that Nvidia might be making changes to its board. Rohan also gives his predictions for whether or not Jensen Huang\u2019s reinstatement will last. Then, Ryan Petersen returns to break down the latest round of tariffs from the Trump administration and explain how they are impacting businesses.&nbsp; Rohan Goswami is a business reporter at Semafor. Ryan Petersen is the CEO of global logistics and supply chain platform Flexport. Subscribe to the Prof G Markets Youtube Channel&nbsp; Follow Prof G Markets here: Instagram: instagram.com/profgmarkets X: x.com/ProfGMarkets TikTok: tiktok.com/@profgmarkets Threads: threads.com/@profgmarkets Follow Ed on Instagram, X and Substack Follow Scott on Instagram Send us your questions or comments by emailing Markets@profgmedia.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9735200337.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/54663ef8-fc08-11ee-a810-5fc7d9606929/image/2dae8d68a17a5cb7298ee425a525ef19.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Semafor's scoop on Nvidia's board shake-up, plus Ryan Petersen on new tariffs",
+      "topic": "Business",
+      "added": "2026-12-02T08:04:00.864666+00:00"
+    },
+    {
+      "id": "858ade1a5c63204d",
+      "kind": "podcast",
+      "title": "Adam Grant on What AI Is Teaching Students About Cheating",
+      "show": "The Prof G Pod with Scott Galloway",
+      "minutes": 58.6,
+      "description": "Scott Galloway speaks with Adam Grant, Wharton professor and organizational psychologist, about why some of his students think cheating is the only way to get ahead and how AI pushed him to bring back handwritten exams. They also discuss what Jensen Huang\u2019s return to Nvidia signals to employees, debate whether universities should ban all-male fraternities, and explore a theme from Grant\u2019s new book, Vibe: how getting rejected can give us the confidence to put ourselves out there again. Check out Adam\u2019s new book, Vibe: The Secrets of Strong Connections in a Lonely World. Follow Adam, @AdamMGrant. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1088682963.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e36115c4-4db6-11ea-be1c-87cdcc67bd9e/image/e7d26304ba7c0a36998a6005e95de6b3.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Adam Grant on why students cheat and why AI brought back handwritten exams",
+      "topic": "AI & education",
+      "added": "2026-12-02T08:04:01.864666+00:00"
+    },
+    {
+      "id": "c7a4c023607ee0ed",
+      "kind": "podcast",
+      "title": "Could we treat cancer with personalized vaccines?",
+      "show": "Short Wave",
+      "minutes": 11.666666666666666,
+      "description": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR\u2019s consumer health correspondent <a href=\"https://www.npr.org/people/96022165/yuki-noguchi\" target=\"_blank\">Yuki Noguchi</a> explains what\u2019s shifted in the science\u2026 and why doctors and patients alike are hopeful about this new medical technology. <br /><br /><em>Interested in more </em><em>discoveries in science and medicine?</em><em> Email us your question at </em><a href=\"mailto:shortwave@npr.org\" target=\"_blank\"><em>shortwave@npr.org</em></a><em>.</em><br /><br /><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show\u2019s perks include sponsor-free listening. Learn more at </em><a href=\"http://plus.npr.org\" target=\"_blank\"><em>plus.npr.org</em></a><em>. </em><br /><br /><br />See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br /><br /><a href=\"https://www.npr.org/about-npr/179878450/privacy-policy\">NPR Privacy Policy</a>",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857",
+      "page_url": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine",
+      "image": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+      "bytes": 0,
+      "why": "mRNA breakthroughs and the real prospects for personalized cancer vaccines",
+      "topic": "Science",
+      "added": "2026-12-02T08:04:02.864666+00:00"
+    },
+    {
+      "id": "307287e0fdd1eeca",
+      "kind": "podcast",
+      "title": "Part One: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+      "show": "Behind the Bastards",
+      "minutes": 77.5,
+      "description": "<p>Back in the mid-1800s a young Chinese scholar failed a series of scams and became convinced he was the brother of Jesus Christ. This led to more than 20 million deaths. For the next two weeks, Robert tells his story.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/4896edf6-e38f-4986-a20e-b511016cbfa0/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
+      "page_url": "https://omny.fm/shows/behind-the-bastards/part-one-how-jesus-christs-chinese-brother-killed-20-million-people",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/image.jpg?t=1749761552&size=Large",
+      "bytes": 0,
+      "why": "The failed scholar who thought he was Jesus's brother and sparked the Taiping war",
+      "topic": "History",
+      "added": "2026-12-02T08:04:03.864666+00:00"
+    },
+    {
+      "id": "4b5865929c7f80d8",
+      "kind": "podcast",
+      "title": "Meteorologists as messengers of climate change",
+      "show": "Science Friday",
+      "minutes": 18.483333333333334,
+      "description": "What's it like to report on the weather in the age of climate change, algorithms, and funding cuts? Two meteorologists weigh in.",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/pdst.fm/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/ac8e2039-dfef-4938-b66a-c2f58f4b7599/episodes/48100b53-eae3-4e03-ba0e-5dbcc930a630/audio/128/default.mp3?aid=rss_feed&awCollectionId=ac8e2039-dfef-4938-b66a-c2f58f4b7599&awEpisodeId=48100b53-eae3-4e03-ba0e-5dbcc930a630&feed=h18ZIZD_",
+      "page_url": "https://www.wnycstudios.org/podcasts/science-friday",
+      "image": "https://image.simplecastcdn.com/images/b99b6401-4efd-485f-b744-84da8d6c14f6/88d16dd9-fbeb-4b94-acd3-e9871b5060cc/3000x3000/sciencefriday-showsquare-2025-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "As storms flood SoCal, meteorologists on forecasting amid climate change and cuts",
+      "topic": "Climate",
+      "added": "2026-12-02T08:04:04.864666+00:00"
+    },
+    {
+      "id": "12a4f9bd6a9ad10c",
+      "kind": "podcast",
+      "title": "The best and worst of tech in 2026",
+      "show": "The Vergecast",
+      "minutes": 39.016666666666666,
+      "description": "A lot has happened in 2026. Like, a LOT. And so, as we near the end of a busy year in tech, David and Nilay offer their takes on some of the year\u2019s biggest, best, and most disastrous \u2014 from fancy AI models to AI laptops to the end of the silliest pickup truck ever made. Subscribe to The Verge for unlimited access to theverge.com, subscriber-exclusive newsletters, and our ad-free podcast feed. We love hearing from you! Email your questions and thoughts to vergecast@theverge.com or call us at 866-VERGE11. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6726929408.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e4c412e6-e1f0-11e8-9bde-83f9d376f059/image/fa367fa8b1b6ca01fc4b8c34d83ba4d8.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Nilay and David on 2026's biggest tech wins and disasters",
+      "topic": "Tech",
+      "added": "2026-12-02T08:04:05.864666+00:00"
+    },
+    {
+      "id": "b17f694a4567c9eb",
+      "kind": "podcast",
+      "title": "Battle of Plataea: Sparta's Finest Hour?",
+      "show": "The Ancients",
+      "minutes": 79.78333333333333,
+      "description": "<p>In 479 BC, with Athens sacked for a second time, the fate of Greece hung in the balance. Facing Mardonius\u2019 massive Persian force, a Spartan-led coalition marched north for a final, decisive stand. </p><br /><p>Tristan Hughes and Roel Konijnendijk relive the brutal clash, botched retreats, and desperate heroism, including a survivor of Thermopylae fighting to reclaim his honour, that finally shattered the Persian invasion.</p><br /><p><strong>MORE</strong></p><p><strong>Herodotus: The Father of History</strong></p><p><a href=\"https://podcasts.apple.com/gb/podcast/herodotus-the-father-of-history/id1520403988?i=1000755128972\" rel=\"noopener noreferrer\" target=\"_blank\">Listen on Apple</a></p><p><a href=\"https://open.spotify.com/episode/1u1NNUgTG3jSc02P57IR7u\" rel=\"noopener noreferrer\" target=\"_blank\">Listen on Spotify</a></p><br /><p><strong>Xerxes the Great</strong></p><p><a href=\"https://podcasts.apple.com/us/podcast/xerxes-the-great/id1520403988?i=1000744989036\" rel=\"noopener noreferrer\" target=\"_blank\">Listen on Apple</a></p><p><a href=\"https://open.spotify.com/episode/34TuppA48iL0ZnzJCUVmF6\" rel=\"noopener noreferrer\" target=\"_blank\">Listen on Spotify</a></p><br /><p><strong>The Ancients is now on YouTube! Watch here: <a href=\"https://www.youtube.com/@TheAncientsPodcast\" rel=\"noopener noreferrer\" target=\"_blank\">@TheAncientsPodcast</a></strong></p><br /><p>Presented by Tristan Hughes. Editor is Aidan Lonergan. Produced by Joseph Knight and Georgie Turner. Studio manager is \u2026",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/the-ancients/e/6b098e06079ab0810c246dcb/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=kVQSwZnHMDSgTS5CU9qaNRdq7nDVi6V9B4BXDW7Lm7A",
+      "page_url": "https://shows.acast.com/the-ancients/episodes/battle-of-plataea-spartas-finest-hour",
+      "image": "https://assets.pippa.io/shows/6215f9e74b795a6299fd3b58/1688118301033-5d81dbbb93ddec91bc01fee4bb292511.jpeg",
+      "bytes": 0,
+      "why": "Sparta's last stand against Persia at Plataea, with a real expert historian",
+      "topic": "History",
+      "added": "2026-12-02T08:04:06.864666+00:00"
     }
   ]
 }
