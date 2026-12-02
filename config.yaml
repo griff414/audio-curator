@@ -12,6 +12,7 @@ profile: |
   Audio must make sense without visuals.
 
 picks_per_day: 8          # how many new items land in the feed each day
+timezone: America/Chicago # "today" for the once-a-day check; GitHub runs can fire hours late
 max_age_days: 4           # ignore anything published longer ago than this
 min_minutes: 4            # skip very short clips
 max_minutes: 120          # skip marathons

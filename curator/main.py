@@ -11,6 +11,7 @@ import logging
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -50,12 +51,16 @@ def run(dry_run: bool) -> None:
     state = load_state()
     now = datetime.now(timezone.utc)
 
-    # Scheduled runs fire more than once a day as a backup (GitHub sometimes drops
-    # them), so skip if today's picks are already in. Manual runs always go ahead.
+    # Scheduled runs fire more than once a day as a backup, and GitHub can fire them
+    # hours late, so skip if today's picks are already in. "Today" is the listener's
+    # local date: a run that fires at 6pm must not count as tomorrow's (UTC) picks.
+    # Manual runs always go ahead.
+    tz = ZoneInfo(cfg.get("timezone", "UTC"))
+    today = now.astimezone(tz).date()
     if os.environ.get("ONLY_ONCE_A_DAY") and any(
-            it["kind"] != "manual" and it["added"][:10] == now.date().isoformat()
+            it["kind"] != "manual" and datetime.fromisoformat(it["added"]).astimezone(tz).date() == today
             for it in state["feed"]):
-        log.info("Today's picks are already in; nothing to do.")
+        log.info("Today's (%s) picks are already in; nothing to do.", today)
         return
 
     cands, headlines = sources.gather(cfg)
