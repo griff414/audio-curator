@@ -51,16 +51,22 @@ def run(dry_run: bool) -> None:
     state = load_state()
     now = datetime.now(timezone.utc)
 
-    # Scheduled runs fire more than once a day as a backup, and GitHub can fire them
-    # hours late, so skip if today's picks are already in. "Today" is the listener's
-    # local date: a run that fires at 6pm must not count as tomorrow's (UTC) picks.
-    # Manual runs always go ahead.
+    # The day has batch windows (morning, afternoon). Scheduled and backup runs fire
+    # several times, and GitHub can fire them hours late, so a run skips if its
+    # window already has picks. Windows use the listener's local clock, so a run that
+    # fires at 6pm can't count as tomorrow morning's (UTC) picks. Manual runs always go.
     tz = ZoneInfo(cfg.get("timezone", "UTC"))
-    today = now.astimezone(tz).date()
+    starts = sorted(cfg.get("batch_start_hours", [0]))
+
+    def window(t: datetime) -> tuple:
+        t = t.astimezone(tz)
+        return t.date(), max([h for h in starts if h <= t.hour], default=starts[0])
+
+    current = window(now)
     if os.environ.get("ONLY_ONCE_A_DAY") and any(
-            it["kind"] != "manual" and datetime.fromisoformat(it["added"]).astimezone(tz).date() == today
+            it["kind"] != "manual" and window(datetime.fromisoformat(it["added"])) == current
             for it in state["feed"]):
-        log.info("Today's (%s) picks are already in; nothing to do.", today)
+        log.info("This window's picks (%s, from %02d:00) are already in; nothing to do.", *current)
         return
 
     cands, headlines = sources.gather(cfg)

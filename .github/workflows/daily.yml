@@ -7,6 +7,8 @@ on:
     - cron: "17 10 * * *"   # 10:17 UTC (5:17am US Eastern)
     - cron: "43 11 * * *"   # backup
     - cron: "29 13 * * *"   # backup
+    - cron: "7 19 * * *"    # midday batch: 19:07 UTC (1:07pm US Central)
+    - cron: "41 20 * * *"   # backup
   workflow_dispatch:        # "Run workflow" button, and the Mac backup trigger
     inputs:
       only_once_a_day:
