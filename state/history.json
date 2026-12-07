@@ -483,6 +483,38 @@
     "1162f5cf2178f8b7": {
       "title": "The Vergecast: Jensen Huang's testimony does not compute",
       "added": "2026-12-07T11:00:49.822076+00:00"
+    },
+    "c356a120b5b3b5bf": {
+      "title": "American History Hit: What Caused the Great Depression?",
+      "added": "2026-12-07T19:07:35.483271+00:00"
+    },
+    "972fb39ea6101a55": {
+      "title": "How I Built This with Guy Raz: Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
+      "added": "2026-12-07T19:07:36.483271+00:00"
+    },
+    "a754679fc1990f49": {
+      "title": "The a16z Show: Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
+      "added": "2026-12-07T19:07:37.483271+00:00"
+    },
+    "cc3f82391a39e293": {
+      "title": "Short History Of...: The Great Escape",
+      "added": "2026-12-07T19:07:38.483271+00:00"
+    },
+    "a07f288d49f44327": {
+      "title": "The a16z Show: Who Decides Which AI Model Is Best? | Arena",
+      "added": "2026-12-07T19:07:39.483271+00:00"
+    },
+    "9c3013dd783260dd": {
+      "title": "The Prof G Pod with Scott Galloway: Nationalize SpaceX",
+      "added": "2026-12-07T19:07:40.483271+00:00"
+    },
+    "904bcba13ab73a85": {
+      "title": "Short Wave: Fluffy stars, space rainbows, and the origin of carbon",
+      "added": "2026-12-07T19:07:41.483271+00:00"
+    },
+    "551a11205becdf8f": {
+      "title": "The Indicator from Planet Money: Is America\u2019s creative class shrinking?",
+      "added": "2026-12-07T19:07:42.483271+00:00"
     }
   },
   "feed": [
@@ -2300,6 +2332,126 @@
       "why": "Unpacking Jensen Huang's grilling by the Senate and what it means for Nvidia",
       "topic": "Tech",
       "added": "2026-12-07T11:00:49.822076+00:00"
+    },
+    {
+      "id": "c356a120b5b3b5bf",
+      "kind": "podcast",
+      "title": "What Caused the Great Depression?",
+      "show": "American History Hit",
+      "minutes": 37.483333333333334,
+      "description": "<p>In October 1929, the Wall Street Crash triggered a massive, worldwide economic depression ... or did it?</p><br /><p>In this episode, Don is joined by Eric Rauchway to discuss the causes of the Great Depression. Eric is a distinguished professor at UC Davis, and author of 'Why the New Deal Matters', 'Winter War: Hoover, Roosevelt, and the First Clash Over the New Deal' and more!</p><br /><p>Produced by Sophie Gee. Edited by Tim Arstall. Senior Producer was Freddy Chick.</p><br /><p>Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week and ad-free podcasts. Sign up at <u><a href=\"https://www.historyhit.com/subscribe\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.historyhit.com/subscribe</a></u>. </p><br /><p><u>You can take part in our listener survey<a href=\"https://www.surveymonkey.co.uk/r/6FFT7MK\" rel=\"noopener noreferrer\" target=\"_blank\"> here</a>.</u></p><br /><p>All music from Epidemic Sounds.</p><br /><p>American History Hit is a History Hit podcast.</p> <hr /><p style=\"color: grey; font-size: 0.75em;\"> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener noreferrer\" style=\"color: grey;\" target=\"_blank\">acast.com/privacy</a> for more information.</p>",
+      "audio_url": "https://sphinx.acast.com/p/open/s/62c7fb2a7acf3900129dffa7/e/6b1187d0b9e0d8fc7d718449/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=Ijt_BdOCRFpwtTR5gAIOH5v7HP3gVpfJKqmhZFXGQeY",
+      "page_url": "https://shows.acast.com/american-history-hit/episodes/what-caused-the-great-depression",
+      "image": "https://assets.pippa.io/shows/62c7fb2a7acf3900129dffa7/1661247079759-503f1e36920dca9c172c0eb16bbdc624.jpeg",
+      "bytes": 0,
+      "why": "Eric Rauchway argues the 1929 crash wasn't really what caused the Great Depression",
+      "topic": "History",
+      "added": "2026-12-07T19:07:35.483271+00:00"
+    },
+    {
+      "id": "972fb39ea6101a55",
+      "kind": "podcast",
+      "title": "Darn Tough: Ric Cabot. The Wild Promise That Turned a Failing Sock Mill Into a $150M/Year Business",
+      "show": "How I Built This with Guy Raz",
+      "minutes": 80.7,
+      "description": "Ric Cabot grew up surrounded by socks. His father opened a hosiery mill in Northfield, Vermont, when Ric was 13, and by the 1990s the family business was making socks for brands like Gap, Banana Republic, and J.Crew. Then, one by one, those customers began moving their orders overseas. By 2003, the mill was insolvent and running three days a week. The company\u2019s bank was losing patience, Ric had a newborn son at home, and some weeks the company held off on paying vendors just to make payroll. So Ric and his father threw a Hail Mary. They took out multiple mortgages on their homes, retooled the mill to make premium merino wool socks, and launched a brand of their own called Darn Tough. They backed every pair with something no other sock company was offering: an unconditional lifetime guarantee. Darn Tough gave away 3,500 pairs at a Vermont marathon, landed a military contract, and handed free socks to REI sales associates so they would recommend them to customers. Today, the company brings in about $150 million a year, and every pair is still made in Vermont. In this episode, Ric explains why he refused to compete with China on price, why he believes customers are the ones who build brands, and why Darn Tough makes socks and nothing else. What You'll Learn How globalization nearly destroyed a multigenerational family business What it's like to risk your personal financial security to save a company Why Ric chose to compete on quality in an industry driven by price How an unconv\u2026",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1914313317.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "How a Vermont sock mill losing Gap and J.Crew orders bet everything on a lifetime guarantee",
+      "topic": "Business",
+      "added": "2026-12-07T19:07:36.483271+00:00"
+    },
+    {
+      "id": "a754679fc1990f49",
+      "kind": "podcast",
+      "title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
+      "show": "The a16z Show",
+      "minutes": 23.316666666666666,
+      "description": "What happens when AI doesn\u2019t just help employees, but starts helping run the company? Databricks CEO Ali Ghodsi says its AI system now prepares his meetings, analyzes the business, suggests decisions, and, as he puts it, \u201ckind of manages me.\u201d Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn\u2019t model intelligence, but context. If an agent can\u2019t access a company\u2019s meetings, data, permissions, and institutional knowledge, he argues, making the underlying model smarter won\u2019t solve the problem. He also explains why AI adoption across large companies could still take five to 10 years, why he thinks recursive self-improvement is overhyped, and why agents are underhyped as a source of economy-wide productivity gains.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f81c8b82-c962-475e-97a5-5b03b7cf1167/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f81c8b82-c962-475e-97a5-5b03b7cf1167&feed=JGE3yC0V",
+      "page_url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
+      "image": "https://image.simplecastcdn.com/images/0d97354a-306b-45f5-bf26-a8d81eef47ec/ed2664df-9371-438e-8baf-dd2ee0fdde87/3000x3000/thea16zshow-podcastcoverart-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "Databricks' CEO on letting an AI system prep his meetings and suggest company decisions",
+      "topic": "AI",
+      "added": "2026-12-07T19:07:37.483271+00:00"
+    },
+    {
+      "id": "cc3f82391a39e293",
+      "kind": "podcast",
+      "title": "The Great Escape",
+      "show": "Short History Of...",
+      "minutes": 52.78333333333333,
+      "description": "In March 1944, after months of hard work and planning, a number of Allied prisoners of war managed to escape through a tunnel from a camp named Stalag Luft 3, in what is now Poland. Thanks to the 1963 film The Great Escape, their story has been mythologised in the popular imagination, where it is remembered as a brave feat of distinctly British derring-do. But the historical facts are more complex \u2013 and more tragic \u2013 than the film implies. So how did several dozen prisoners of war manage to escape from a heavily guarded German camp? Who were the men who masterminded the attempt? And did any of the escapees actually make it home? This is a Short History Of The Great Escape. A Noiser podcast production. Hosted by John Hopkins. With thanks to Guy Walters, a historian, journalist and the author of The Real Great Escape. Written by Emmie Rose Price-Goodfellow | Produced by Kate Simants | Production Assistant: Chris McDonald | Exec produced by Katrina Hughes | Sound supervisor: Matt Peaty | Sound design by Oliver Sanders | Assembly edit by Dorry Macaulay | Compositions by Oliver Baines, Dorry Macaulay, Tom Pink | Mix & mastering: Cody Reynolds-Shaw | Fact Check: Sean Coleman Unlock the next two episodes of Short History Of\u2026 right now by subscribing to Noiser+. You\u2019ll also get ad-free listening and early access to shows across the Noiser podcast network, including Real Survival Stories and Sherlock Holmes Short Stories. Just click the subscription banner at the top of the feed, or h\u2026",
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/NSR3723481558.mp3",
+      "page_url": "https://www.noiser.com/short-history-of",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/bdec0bea-ef1e-11eb-bd37-9f6488638e15/image/b04d1dd8ba7cb039298c75b4e863e42c.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "The real Stalag Luft III tunnel escape, beyond the mythology of the 1963 film",
+      "topic": "History",
+      "added": "2026-12-07T19:07:38.483271+00:00"
+    },
+    {
+      "id": "a07f288d49f44327",
+      "kind": "podcast",
+      "title": "Who Decides Which AI Model Is Best? | Arena",
+      "show": "The a16z Show",
+      "minutes": 13.783333333333333,
+      "description": "OpenAI has ChatGPT, Anthropic has Claude, and Google has Gemini. But how do we actually know which model is best? For The Method, Sophia Dew visits Arena, where co-founder and CEO Anastasios Angelopoulos explains why millions of blind, head-to-head comparisons from real users can reveal things static benchmarks miss. Users prompt two anonymous models, vote for the better result, and collectively shape a live picture of the AI frontier. They also get into Arena\u2019s unusual business model, why frontier labs test unreleased models on the platform, the importance of keeping access free, and why evaluating tomorrow\u2019s long-running agents will require entirely new ways of measuring AI.",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/60bac0bf-783c-44f0-99e7-7e4bc6eca180/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=60bac0bf-783c-44f0-99e7-7e4bc6eca180&feed=JGE3yC0V",
+      "page_url": "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c",
+      "image": "https://image.simplecastcdn.com/images/0d97354a-306b-45f5-bf26-a8d81eef47ec/ed2664df-9371-438e-8baf-dd2ee0fdde87/3000x3000/thea16zshow-podcastcoverart-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "How millions of blind head-to-head votes decide which AI model is actually best",
+      "topic": "AI",
+      "added": "2026-12-07T19:07:39.483271+00:00"
+    },
+    {
+      "id": "9c3013dd783260dd",
+      "kind": "podcast",
+      "title": "Nationalize SpaceX",
+      "show": "The Prof G Pod with Scott Galloway",
+      "minutes": 18.25,
+      "description": "As read by George Hahn. https://www.profgmedia.com/p/nationalize-spacex Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7637299011.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e36115c4-4db6-11ea-be1c-87cdcc67bd9e/image/e7d26304ba7c0a36998a6005e95de6b3.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "A provocative case for public ownership of SpaceX, just as Tesla merger talks collapse",
+      "topic": "Business",
+      "added": "2026-12-07T19:07:40.483271+00:00"
+    },
+    {
+      "id": "904bcba13ab73a85",
+      "kind": "podcast",
+      "title": "Fluffy stars, space rainbows, and the origin of carbon",
+      "show": "Short Wave",
+      "minutes": 15.433333333333334,
+      "description": "Carbon is essential to life on Earth, and it\u2019s all around us. But where does it come from? In this episode, taped during Short Wave\u2019s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist <a href=\"https://carnegiescience.edu/bio/madeleine-mckenzie\" target=\"_blank\">Madeleine McKenzie</a> takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system.<br /><br /><em>Interested in more space science? Email us at </em><a href=\"mailto:shortwave@npr.org\" target=\"_blank\"><em>shortwave@npr.org</em></a><br /><br /><em>Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show\u2019s perks include sponsor-free listening. Learn more at </em><a href=\"http://plus.npr.org/\" target=\"_blank\"><em>plus.npr.org</em></a><em>. </em><br /><br />See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.<br /><br /><a href=\"https://www.npr.org/about-npr/179878450/privacy-policy\">NPR Privacy Policy</a>",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/94d4c354-2596-49db-9ad6-da9be77e5ff0/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=94d4c354-2596-49db-9ad6-da9be77e5ff0&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050970&p=510351&d=926&size=14818368",
+      "page_url": "https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa",
+      "image": "https://media.npr.org/assets/img/2022/09/23/short-wave_tile_npr-network-01_sq-c268cdb6be92867b01c6ef7e65aed8d605525779.jpg?s=1400&c=66&f=jpg",
+      "bytes": 0,
+      "why": "Where Earth's carbon comes from, traced to fluffy stars and space rainbows",
+      "topic": "Science",
+      "added": "2026-12-07T19:07:41.483271+00:00"
+    },
+    {
+      "id": "551a11205becdf8f",
+      "kind": "podcast",
+      "title": "Is America\u2019s creative class shrinking?",
+      "show": "The Indicator from Planet Money",
+      "minutes": 8.95,
+      "description": "Is the creative class in the U.S. shrinking? It\u2019s not easy to find out. Today on the show: the art and science of measuring how cultural workers are faring amid disruptions like generative AI.<br /><br />Fact checking by <a href=\"https://www.npr.org/people/1268825622/sierra-juarez\" target=\"_blank\">Sierra Juarez</a>.<br /><br /><strong>Your Next Listen </strong><br />\u2013<a href=\"https://lnk.to/Fqg77yWE\" target=\"_blank\">Caution: Men NOT at Work<br /></a>\u2013Over 2,000 episodes in <a href=\"https://app.npr.org/aggregation/510325\" target=\"_blank\">our archive on the NPR App</a><br /><br /><strong>Connect with The Indicator from Planet Money</strong><br />\u2013<a href=\"https://npr.org/indicatornewsletter\" target=\"_blank\">The Indicator newsletter</a> \u2014 a weekly roundup of news, ideas and staff picks. <br />\u2013<a href=\"https://www.instagram.com/planetmoney/?hl=en\" target=\"_blank\">Instagram</a>, <a href=\"https://www.tiktok.com/@planetmoney\" target=\"_blank\">TikTok</a> and <a href=\"https://www.youtube.com/playlist?list=PLiWlgFyO9hsMut185wEh-5F9YMUF6wqar\" target=\"_blank\">YouTube</a> <br />\u2013Find the <a href=\"https://lnk.to/i3AukBdDWE\" target=\"_blank\">Planet Money book</a> <br />\u2013Find the <a href=\"https://shopnpr.org/products/planet-moneys-sell-me-a-sasquatch-board-game?Pmax&amp;gad_source=1&amp;gad_campaignid=23597731376&amp;gbraid=0AAAABCDc-MlxLoHpn3aB7Cl5X-nVnzyXL&amp;gclid=Cj0KCQjwuJLWBhD_ARIsAIBcRUwrAD7rYHnu5no4C0djeuOI59nR5dW4zDuToOiV0blG0NXSP6pqf5IaAkinEALw_wcB\" target=\"_blank\">Planet Money gam\u2026",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/f5eb4857-4c25-4dc6-8e06-036b7f25bde1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=f5eb4857-4c25-4dc6-8e06-036b7f25bde1&feed=IFy3imsg&t=podcast&e=nx-s1-6064856&p=510325&d=537&size=8601687",
+      "page_url": "https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking",
+      "image": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
+      "bytes": 0,
+      "why": "The tricky work of measuring whether generative AI is shrinking America's creative class",
+      "topic": "Economics",
+      "added": "2026-12-07T19:07:42.483271+00:00"
     }
   ]
 }
