@@ -715,6 +715,38 @@
     "05dc94c097eb0ef3": {
       "title": "In Our Time: Margaret Cavendish",
       "added": "2026-12-11T19:07:43.181624+00:00"
+    },
+    "eb0d8b565f853bf2": {
+      "title": "Marketplace: It\u2019s good for the Fed to \u201cshake it up\"",
+      "added": "2026-12-12T06:42:17.405945+00:00"
+    },
+    "4cde81af32b74a02": {
+      "title": "Planet Money: Beach houses are falling into the ocean. And you\u2019re paying for it",
+      "added": "2026-12-12T06:42:18.405945+00:00"
+    },
+    "9dc5b2ae7211a07d": {
+      "title": "The AI Daily Brief: Artificial Intelligence News and Analysis: An AI Pause Is Becoming a Real Possibility",
+      "added": "2026-12-12T06:42:19.405945+00:00"
+    },
+    "d3dcaddf7dcffc36": {
+      "title": "Cautionary Tales with Tim Harford: The Drop of Paint that Sank a Submarine",
+      "added": "2026-12-12T06:42:20.405945+00:00"
+    },
+    "7650338afa8fb5ae": {
+      "title": "Heavyweight: #73 The Fish Man",
+      "added": "2026-12-12T06:42:21.405945+00:00"
+    },
+    "1106287c6de47aa9": {
+      "title": "All-In with Chamath, Jason, Sacks & Friedberg: Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "added": "2026-12-12T06:42:22.405945+00:00"
+    },
+    "62c131d4b3985b35": {
+      "title": "Better Offline: Monologue: Did SoftBank Work With Alice Huang?",
+      "added": "2026-12-12T06:42:23.405945+00:00"
+    },
+    "091e8b3124b302b3": {
+      "title": "Radiolab: The Flight Before Christmas",
+      "added": "2026-12-12T06:42:24.405945+00:00"
     }
   },
   "feed": [
@@ -3402,6 +3434,126 @@
       "why": "The 17th-century duchess who crashed the Royal Society and wrote sci-fi",
       "topic": "History",
       "added": "2026-12-11T19:07:43.181624+00:00"
+    },
+    {
+      "id": "eb0d8b565f853bf2",
+      "kind": "podcast",
+      "title": "It\u2019s good for the Fed to \u201cshake it up\"",
+      "show": "Marketplace",
+      "minutes": 25.45,
+      "description": "<p>Inflation is persistent, the Fed just hiked rates again, and President Trump is more than a little upset about it. Who better to discuss our current economic moment with than Chicago Fed President Austan Goolsbee? Goolsbee, known to frequent \u201cMarketplace\u201d listeners as a dedicated data dog, spoke with Kai about the central bank\u2019s new chair, his advice to Fed critics, and \u201cborderline disturbing\u201d inflation. Also in this episode, we visit a grocery store to understand how BLS economists build the CPI market basket.</p><br /><p><em>Every story has an economic angle. Want some in your inbox? </em><em><a href=\"https://www.marketplace.org/newsletters\">Subscribe</a></em><em> to our daily or weekly newsletter.</em></p><br /><p><em>Marketplace is more than a radio show. Check out our original reporting and financial literacy content at </em><em><a href=\"https://www.marketplace.org/\">marketplace.org</a></em><em> \u2014 and consider </em><em><a class=\"default\" href=\"https://mktplc.org/support-pmshow\">making an investment</a></em><em> in our future.</em></p><br /><p><em>Read the stories in today\u2019s episode:</em></p><br /><ul><li><a class=\"default\" href=\"https://www.marketplace.org/story/2026/12/11/how-does-the-bls-put-together-the-consumer-price-index\">What's in the BLS's inflation equation?</a></li><li>WATCH: <a class=\"default\" href=\"https://www.marketplace.org/story/2026/12/11/chicago-fed-president-goolsbee-speaks-with-marketplaces-kai-ryssdal\">Inflation is so persistent that it\u2019s \u201cborderli\u2026",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/11/pm_20261211_PM_PODCAST_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M9K7XQ7SG4FP7AJV45DK17QQ",
+      "page_url": "https://www.marketplace.org/episode/2026/12/11/its-good-for-the-fed-to-shake-it-up",
+      "image": "https://img.apmcdn.org/2cdc31dad47bb9956cb2728a8329beaab1035ea0/square/b9d891-20220203-marketplace-logo-2000.jpg",
+      "bytes": 0,
+      "why": "Chicago Fed's Goolsbee on persistent inflation, another hike, and the White House's anger",
+      "topic": "Economy",
+      "added": "2026-12-12T06:42:17.405945+00:00"
+    },
+    {
+      "id": "4cde81af32b74a02",
+      "kind": "podcast",
+      "title": "Beach houses are falling into the ocean. And you\u2019re paying for it",
+      "show": "Planet Money",
+      "minutes": 26.4,
+      "description": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? <br /><br />On today\u2019s show, NPR's Rebecca Hersher digs into the upside-down world of FEMA flood insurance to understand the web of incentives pushing homeowners to let their homes collapse. And she uncovers an abandoned solution to this problem that lawmakers came up with decades ago. <br /><br />For more photos and to see videos of beach houses falling into the ocean, check out Rebecca\u2019s original story: <a href=\"https://www.npr.org/2026/09/17/nx-s1-5844642/fema-homes-collapse-ocean-climate-north-carolina-maine\" target=\"_blank\">People's houses are collapsing into the ocean. FEMA gives them no other option</a> <br /><br /><em>Read: </em><br /> - Our book: <a href=\"https://lnk.to/i3AukBdD\" target=\"_blank\">Planet Money: A Guide to the Economic Forces That Shape Your Life</a> <br /> - Our weekly longform <a href=\"https://n.pr/3zrFvUB\" target=\"_blank\">Planet Money newsletter</a><br /> - Our weekly <a href=\"https://www.npr.org/newsletter/indicator\" target=\"_blank\">Indicator round-up newsletter</a><br /><br /><em>Follow: </em><br /> - <a href=\"https://n.pr/3FqLuws\" target=\"_blank\">Instagram</a><br /> - <a href=\"https://n.pr/3sGZdrq\" target=\"_blank\">TikTok</a><br /> - <a href=\"https://lnk.to/iCVDaW3C\u2026",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+      "page_url": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip",
+      "image": "https://media.npr.org/assets/img/2022/10/24/pm_new_tile_2022_sq-e543deddd0a46a98be481b46e6a72efa6b52236f.jpg?s=1400&c=66&f=jpg",
+      "bytes": 0,
+      "why": "Why eroding beach houses collapse into the sea, and who ends up paying the cleanup",
+      "topic": "Economics",
+      "added": "2026-12-12T06:42:18.405945+00:00"
+    },
+    {
+      "id": "9dc5b2ae7211a07d",
+      "kind": "podcast",
+      "title": "An AI Pause Is Becoming a Real Possibility",
+      "show": "The AI Daily Brief: Artificial Intelligence News and Analysis",
+      "minutes": 22.733333333333334,
+      "description": "<p>The debate over an AI pause is moving into the specifics of how one might actually work. NLW explores proposals from Anthropic and OpenAI, the shifting attitudes of Silicon Valley accelerationists and why conventional wisdom about China\u2019s willingness to slow down may be due for a rethink.</p><p><strong>YEAR END LISTENER SURVEY: </strong><a href=\"https://aidailybrief.ai/listener-survey\">\u2060\u2060\u2060\u2060\u2060\u2060https://aidailybrief.ai/listener-survey\u2060\u2060\u2060\u2060\u2060\u2060</a></p><p><strong>How We Got Here - New Episode: How Oil Still Runs the World</strong></p><p><strong>Spotify</strong>: https://open.spotify.com/episode/3It2zguq8n5NXLsiPt5obd</p><p><strong>Apple</strong>: https://podcasts.apple.com/us/podcast/how-oil-still-runs-the-world/id6822359990?i=1000806151957</p><p><br /></p><p><strong>Brought to you by:</strong></p><p><strong>KPMG</strong> \u2013 New KPMG and UT Austin research shows what separates \u201cAI Amplifiers\u201d from everyone else. Learn more at <a href=\"https://kpmg.com/us/en/articles/2026/ai-redefining-career-success-empower-your-talent-thrive.html?utm_source=the_ai_daily_brief&amp;utm_medium=native&amp;utm_content=podcast&amp;utm_campaign=701dV00000aMKrPQAW&amp;cid=701dV00000aMKrPQAW\">\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060kpmg.com/us/AIamplifiers\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060</a></p><p><strong>Base44</strong> - Build real software with AI. 30% off your first year - <a href=\"https://base44.com/BRIEF\">\u2060\u2060\u2060\u2060https://base44.com/BRIEF\u2060\u2060\u2060\u2060</a></p><p><strong>Ema</strong> - See how Ema's AI \u2026",
+      "audio_url": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3",
+      "page_url": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+      "bytes": 0,
+      "why": "How an AI pause might actually work: Anthropic and OpenAI proposals, plus China",
+      "topic": "AI",
+      "added": "2026-12-12T06:42:19.405945+00:00"
+    },
+    {
+      "id": "d3dcaddf7dcffc36",
+      "kind": "podcast",
+      "title": "The Drop of Paint that Sank a Submarine",
+      "show": "Cautionary Tales with Tim Harford",
+      "minutes": 44.75,
+      "description": "<p>Brand new submarine HMS Thetis is the pride of the British Navy. In 1939, she sets out for a test dive with 103 men on board. But a tiny flaw in her construction has gone unnoticed, and the crew of Thetis is soon racing against time to stop that flaw from spiraling into total destruction.&nbsp;</p> <p>For a full list of show notes, see <a href=\"https://timharford.com/\">timharford.com</a></p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/pdrl.fm/18db03/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/f7042a9a-989a-41c4-9725-b51c01675ad7/audio.mp3?utm_source=Podcast&in_playlist=7f5a4714-6b10-4ccf-a424-ae390037ac70",
+      "page_url": "https://omny.fm/shows/cautionary-tales-with-tim-harford/the-drop-of-paint-that-sank-a-submarine",
+      "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/7f5a4714-6b10-4ccf-a424-ae390037ac70/image.jpg?t=1650471153&size=Large",
+      "bytes": 0,
+      "why": "How one tiny drop of paint doomed the brand-new submarine HMS Thetis in 1939",
+      "topic": "History",
+      "added": "2026-12-12T06:42:20.405945+00:00"
+    },
+    {
+      "id": "7650338afa8fb5ae",
+      "kind": "podcast",
+      "title": "#73 The Fish Man",
+      "show": "Heavyweight",
+      "minutes": 29.3,
+      "description": "<p>Over the course of a year, a mysterious stranger left 17-year-old Devin a series of twenty messages&mdash;each one about gefilte fish. Devin and her mom enlist Jonathan to get to the bottom of it.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+      "audio_url": "https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/48eb43fb-962f-4c00-b447-b51b01379345/audio.mp3?utm_source=Podcast&in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb",
+      "page_url": "https://omny.fm/shows/heavyweight/73-the-fish-man",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
+      "bytes": 0,
+      "why": "A year of anonymous messages about gefilte fish, and the hunt for who sent them",
+      "topic": "Storytelling",
+      "added": "2026-12-12T06:42:21.405945+00:00"
+    },
+    {
+      "id": "1106287c6de47aa9",
+      "kind": "podcast",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "minutes": 84.46666666666667,
+      "description": "<p>(0:00) Episode 300 and Dario wins TIME Person of the Year!</p> <p>(4:07) Open source surging vs closed model token usage and spend</p> <p>(16:45) Anthropic's power grab, the end of open source?</p> <p>(44:13) Massive negative impact of potential open source restrictions</p> <p>(55:11) Nvidia's new business model: end-to-end compliance and ownership for chip tracking, datacenter/national security hypocrisy</p> <p>(1:05:31) Recession risk, Fed hikes again, AI debt contagion?</p> <p>Follow the besties:</p> <p><a href=\"https://x.com/chamath\">https://x.com/chamath</a></p> <p><a href=\"https://x.com/Jason\">https://x.com/Jason</a></p> <p><a href=\"https://x.com/DavidSacks\">https://x.com/DavidSacks</a></p> <p><a href=\"https://x.com/friedberg\">https://x.com/friedberg</a></p> <p>Follow on X:</p> <p><a href=\"https://x.com/theallinpod\">https://x.com/theallinpod</a></p> <p>Follow on Instagram:</p> <p><a href=\"https://www.instagram.com/theallinpod\">https://www.instagram.com/theallinpod</a></p> <p>Follow on TikTok:</p> <p><a href=\"https://www.tiktok.com/@allin\">https://www.tiktok.com/@allin</a></p> <p>Follow on LinkedIn:</p> <p><a href=\"https://www.linkedin.com/company/allinpod\">https://www.linkedin.com/company/allinpod</a></p> <p>Intro Music Credit:</p> <p><a href=\"https://rb.gy/tppkzl\">https://rb.gy/tppkzl</a></p> <p><a href=\"https://x.com/yung_spielburg\">https://x.com/yung_spielburg</a></p> <p>Intro Video Credit:</p> <p><a href=\"https://x.com/TheZachEffect\">https://x.com/TheZachEffect</\u2026",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E300_Ch.mp3?dest-id=1928300",
+      "page_url": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+      "image": "https://static.libsyn.com/p/assets/a/9/c/b/a9cb4d1dadb1ea21/all-in_logo.png",
+      "bytes": 0,
+      "why": "Anthropic's Washington clout, the threat to open-source AI, and the Fed's hike",
+      "topic": "AI policy",
+      "added": "2026-12-12T06:42:22.405945+00:00"
+    },
+    {
+      "id": "62c131d4b3985b35",
+      "kind": "podcast",
+      "title": "Monologue: Did SoftBank Work With Alice Huang?",
+      "show": "Better Offline",
+      "minutes": 13.816666666666666,
+      "description": "<p>In this week's Better Offline monologue, Ed Zitron walks you through how SoftBank appears to have bought SkyVault, a company run by the former CTO of Megaspeed - and how an identical Shanghai SkyVault in China may directly link Alice Huang&rsquo;s empire to the Stargate data center project.<br /><br />Newsletter SkyVault section: https://www.wheresyoured.at/the-great-siliconspiracy/#softbank-bought-a-company-skyvault-run-by-megaspeed%E2%80%99s-cto-in-september-2026-%E2%80%94-and-an-identical-%E2%80%9Cshanghai-skyvault%E2%80%9D-was-funded-by-alice-huang-who-had-a-%E2%80%9Cbig-meeting%E2%80%9D-with-softbank-about-megaspeed<br /><br /></p> <p>Save $10 off a year of my premium newsletter:&nbsp;<a href=\"https://edzitronswheresyouredatghostio.outpost.pub/public/promo-subscription/gzqwkv54e1\">https://edzitronswheresyouredatghostio.outpost.pub/public/promo-subscription/gzqwkv54e1</a></p> <p>YOU CAN NOW BUY BETTER OFFLINE MERCH! Go to&nbsp;<a href=\"https://cottonbureau.com/people/better-offline\">https://cottonbureau.com/people/better-offline</a> and use code&nbsp;<strong>FREE99</strong> for free shipping on orders of $99 or more.</p> <p>---</p> <p>LINKS: <a href=\"https://www.tinyurl.com/betterofflinelinks\">https://www.tinyurl.com/betterofflinelinks</a></p> <p>Newsletter: <a href=\"https://www.wheresyoured.at/\">https://www.wheresyoured.at/</a></p> <p>Reddit: <a href=\"https://www.reddit.com/r/BetterOffline/\">https://www.reddit.com/r/BetterOffline/</a>&nbsp;</p> <p>Discord: <a href=\"ht\u2026",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cf0c25ad-cf01-4da5-ae1c-b0fc015f790e/02fca0fe-62e9-4244-af2e-b51c016b58ec/audio.mp3?utm_source=Podcast&in_playlist=53ed270b-7147-4f70-81c2-b0fc015fe4ed",
+      "page_url": "https://omny.fm/shows/better-offline/monologue-did-softbank-work-with-alice-huang",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cf0c25ad-cf01-4da5-ae1c-b0fc015f790e/image.jpg?t=1771968551&size=Large",
+      "bytes": 0,
+      "why": "Tracing SoftBank's SkyVault deal to the Megaspeed chip-smuggling network",
+      "topic": "Tech investigation",
+      "added": "2026-12-12T06:42:23.405945+00:00"
+    },
+    {
+      "id": "091e8b3124b302b3",
+      "kind": "podcast",
+      "title": "The Flight Before Christmas",
+      "show": "Radiolab",
+      "minutes": 43.983333333333334,
+      "description": "Tales of the endurance test that is flying on a commercial airliner with your fellow humans.",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/e81162ec-8536-43ec-a62a-70213593c903/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=e81162ec-8536-43ec-a62a-70213593c903&feed=EmVW7VGp",
+      "page_url": "https://www.radiolab.org",
+      "image": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "Tales from the endurance test of flying commercial with your fellow humans",
+      "topic": "Culture",
+      "added": "2026-12-12T06:42:24.405945+00:00"
     }
   ]
 }
