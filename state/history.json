@@ -843,6 +843,10 @@
     "f87259cf1a3ae67e": {
       "title": "The Compound and Friends: Tom Lee says \u201cThis is it.\u201d",
       "added": "2026-12-13T19:07:47.566119+00:00"
+    },
+    "b0417a7833fa2914": {
+      "title": "This American Life: 903: The Big Blob of Compute",
+      "added": "2026-12-14T08:34:33.476093+00:00"
     }
   },
   "feed": [
@@ -4010,6 +4014,21 @@
       "why": "Tom Lee's 2027 bull case for the S&P after a brutal AI selloff",
       "topic": "Investing",
       "added": "2026-12-13T19:07:47.566119+00:00"
+    },
+    {
+      "id": "b0417a7833fa2914",
+      "kind": "podcast",
+      "title": "903: The Big Blob of Compute",
+      "show": "This American Life",
+      "minutes": 58.15,
+      "description": "<p>The secret plan to create a godlike superintelligence lands in a small town in southern Michigan. </p><p><p>Become a <a href=\"https://thisamericanlife.supercast.com/?&amp;utm_source=rss&amp;utm_medium=shownotes\">This American Life Partner</a> to listen ad-free and receive regular bonus episodes. A subscription also <a href=\"https://thisamericanlife.supercast.com/gifts/new?utm_campaign=lifepartners-gift&amp;utm_source=rss&amp;utm_medium=shownotes\">makes a great holiday gift!</a></p></p><p>(00:00:00) Prologue: Guest host Zoe Chace interviews tech reporter Kevin Roose about a secret document he obtained from the vaults of OpenAI, written by Dario Amodei before he went on to start Anthropic. In it, Amodei laid out the recipe for artificial general intelligence, then tried to keep it under wraps. The insight was simple: if you want to make your model smarter, make it bigger. The result was data centers popping up all over the country, causing chaos at the most local levels of government. (9 minutes)</p><p>(00:09:30) Act One: Zoe Chace walks us through what happens when the big blob of compute shows up in the city of Mason, Michigan, and how it pits neighbor against neighbor. The city manager works on an ordinance to regulate data centers, and people in town assume she and the mayor are in cahoots with the land developer. (26 minutes)</p><p>(00:36:44) Act Two: Zoe Chace continues our story. The beleaguered Mason city manager discovers that cities and townships all over the state\u2026",
+      "audio_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache",
+      "page_url": "https://www.thisamericanlife.org/903/the-big-blob-of-compute",
+      "image": "https://thisamericanlife.org/sites/all/themes/thislife/img/tal-logo-3000x3000.png",
+      "bytes": 0,
+      "why": "",
+      "topic": "",
+      "added": "2026-12-14T08:34:33.476093+00:00"
     }
   ]
 }
