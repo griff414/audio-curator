@@ -915,6 +915,38 @@
     "1149798e93ccb53c": {
       "title": "The Compound and Friends: History Says You Buy Them Now with Nick Colas and Jessica Rabe",
       "added": "2026-12-15T19:24:01.745323+00:00"
+    },
+    "95a33bea5316b9a7": {
+      "title": "Marketplace: Data centers add pressure to all corners of this economy",
+      "added": "2026-12-16T06:45:42.240805+00:00"
+    },
+    "cd8de08f8d3bfb54": {
+      "title": "Lenny's Podcast: Product | Career | Growth: Google is cooking: Inside DeepMind\u2019s non-stop push to win the frontier",
+      "added": "2026-12-16T06:45:43.240805+00:00"
+    },
+    "178251a8cd72dbe8": {
+      "title": "How I Built This with Guy Raz: Zynga: Mark Pincus. How FarmVille took over Facebook",
+      "added": "2026-12-16T06:45:44.240805+00:00"
+    },
+    "0c02cbf3a77a96a1": {
+      "title": "Freakonomics Radio: Is Screen Time as Poisonous as We Think? (Update)",
+      "added": "2026-12-16T06:45:45.240805+00:00"
+    },
+    "72faadbd153f603b": {
+      "title": "Radiolab: Terrestrials: The Dark",
+      "added": "2026-12-16T06:45:46.240805+00:00"
+    },
+    "91407cb897dc6fe0": {
+      "title": "American History Hit: The Rise of the Rockefellers",
+      "added": "2026-12-16T06:45:47.240805+00:00"
+    },
+    "0034d3cccab078b5": {
+      "title": "The AI Daily Brief: Artificial Intelligence News and Analysis: The Next Big Shift in How We Use AI",
+      "added": "2026-12-16T06:45:48.240805+00:00"
+    },
+    "36e5f0080c6fa6ee": {
+      "title": "Science Friday: How the U.S. is modernizing its nuclear weapons arsenal",
+      "added": "2026-12-16T06:45:49.240805+00:00"
     }
   },
   "feed": [
@@ -4352,6 +4384,126 @@
       "why": "DataTrek's Colas and Rabe: is the AI sell-off a bubble bursting or a buying chance?",
       "topic": "Markets",
       "added": "2026-12-15T19:24:01.745323+00:00"
+    },
+    {
+      "id": "95a33bea5316b9a7",
+      "kind": "podcast",
+      "title": "Data centers add pressure to all corners of this economy",
+      "show": "Marketplace",
+      "minutes": 25.683333333333334,
+      "description": "<p>As the AI infrastructure buildout continues, we\u2019re going to see a ton more data centers. But these sprawling complexes aren\u2019t simply containers for advanced computers. They\u2019re also gigantic investments that produce a profound effect on price inflation and housing costs. Not to mention the waves of AI anxiety that have put the stock market through the wringer. In this episode, we dig into how data centers are shifting this economy \u2014 by shaking up investors, by squeezing housing markets, and by keeping inflation hot.</p><br /><p><em>Every story has an economic angle. Want some in your inbox? </em><em><a href=\"https://www.marketplace.org/newsletters\">Subscribe</a></em><em> to our daily or weekly newsletter.</em></p><br /><p><em>Marketplace is more than a podcast. Check out our original reporting and financial literacy content at </em><em><a href=\"https://www.marketplace.org/\">marketplace.org</a></em><em> \u2014 and consider </em><em><a class=\"default\" href=\"https://mktplc.org/support-pmshow\">making an investment</a></em><em> in our future.</em></p><br /><p><em>Read the stories in today\u2019s episode:</em></p><br /><ul><li><a class=\"default\" href=\"https://www.marketplace.org/story/2026/12/15/oracle-delivered-strong-q2-earnings-investors-remain-wary\">Oracle's latest earning report delivers good news, with some wrinkles</a></li><li><a class=\"default\" href=\"https://www.marketplace.org/story/2026/12/15/energy-prices-drop-but-data-centers-keep-ppi-high\">Energy prices are cooling, but the da\u2026",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/5/dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/VnCzW2iO9G8z4eDWfXCd/play.publicradio.org/podcast/o/marketplace/pm/2026/12/15/pm_20261215_PM_Podcast_64.mp3?awCollectionId=mkp-MKP-PM&awEpisodeId=01M9XHC8693FXHBKNTZ514TPFK",
+      "page_url": "https://www.marketplace.org/episode/2026/12/15/data-centers-add-pressure-to-all-corners-of-this-economy",
+      "image": "https://img.apmcdn.org/2cdc31dad47bb9956cb2728a8329beaab1035ea0/square/b9d891-20220203-marketplace-logo-2000.jpg",
+      "bytes": 0,
+      "why": "How the AI data center boom is quietly pushing up inflation and housing costs",
+      "topic": "Economy",
+      "added": "2026-12-16T06:45:42.240805+00:00"
+    },
+    {
+      "id": "cd8de08f8d3bfb54",
+      "kind": "podcast",
+      "title": "Google is cooking: Inside DeepMind\u2019s non-stop push to win the frontier",
+      "show": "Lenny's Podcast: Product | Career | Growth",
+      "minutes": 75.91666666666667,
+      "description": "<p>Just months ago, much of tech had written Google off in the AI race. Today, Gemini\u2019s Neon is one of the most beloved frontier models on the market\u2014many builders are calling it the model of the year. <strong>Melvin Johnson</strong> oversees post-training for Gemini at Google DeepMind and has been on the team since Gemini 1.0. An 11-year Google veteran who started as an entry-level L3 engineer on Google Translate, he leads the team responsible for shaping Gemini\u2019s behavior, taste, and judgment.</p><p></p><p><strong>We discuss:</strong></p><p>1. How Google pulled off its Gemini turnaround after so many had counted them out</p><p>2. Why Melvin watches every minute of his harshest critics\u2019 YouTube reviews</p><p>3. The specific behavior goals behind Neon</p><p>4. Post-training explained in plain English</p><p>5. How Google is working with internal designers to teach its AI better design</p><p>6. Recursive self-improvement, AI alignment, and where things are heading</p><p>7. What he\u2019s teaching his kids to help them thrive in an AI world</p><p>\u2014</p><p><strong>Episode recorded on December 9th, 2026</strong></p><p>\u2014</p><p><strong>Brought to you by:</strong></p><p><a href=\"https://workos.com/lenny\" target=\"_blank\"><strong>WorkOS</strong></a>\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p><p><a href=\"https://getdx.com/?utm_source=lenny&#38;utm_medium=sponsorship&#38;utm_campaign=q42026\" target=\"_blank\"><strong>DX</strong></a>\u2014Engineering intelligence for the AI era<\u2026",
+      "audio_url": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228761237/269a328b5f7dc3a5dd5155cf583cea8f.mp3",
+      "page_url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "image": "https://substackcdn.com/feed/podcast/10845/6f98962f26f1b886bac3a845bb7ee00b.jpg",
+      "bytes": 0,
+      "why": "Gemini's post-training lead on how Google clawed back to the AI frontier",
+      "topic": "AI",
+      "added": "2026-12-16T06:45:43.240805+00:00"
+    },
+    {
+      "id": "178251a8cd72dbe8",
+      "kind": "podcast",
+      "title": "Zynga: Mark Pincus. How FarmVille took over Facebook",
+      "show": "How I Built This with Guy Raz",
+      "minutes": 82.6,
+      "description": "After being pushed out of two companies he founded, Mark Pincus was determined to stay in control of his next venture. Then, in 2007, when Facebook opened its platform to outside developers, he saw an opportunity to build a business around social gaming. Within a few years, FarmVille had become a cultural phenomenon and Zynga was worth billions. But the company's explosive growth brought controversy, and its dependence on Facebook would eventually contribute to its dramatic decline. In this episode, Mark shares how he navigated Zynga's rise and fall, turned the business around, and ultimately sold it for nearly $13 billion. What You\u2019ll Learn How Mark financed his first startup after losing his savings What being pushed out of two companies taught Mark about founder control Why Tribe.net failed despite Mark correctly anticipating the rise of social networking How Zynga built a lucrative business around free games and virtual goods Why Mark bet on FarmVille despite internal skepticism How Mark responds to accusations he copied other developers' games What happened behind closed doors as Zynga battled Facebook Why Zynga struggled to adapt to mobile gaming What it took to turn the business around after its stock collapsed You Might Also Like: Roblox: David Baszucki - https://podcasts.apple.com/us/podcast/roblox-david-baszucki/id1150510297?i=1000575141228&nbsp; Discord: Jason Citron - https://podcasts.apple.com/fr/podcast/discord-jason-citron/id1150510297?i=1000552968584&nbsp; Ata\u2026",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9745332538.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Mark Pincus on riding Facebook's platform to build FarmVille and Zynga",
+      "topic": "Business",
+      "added": "2026-12-16T06:45:44.240805+00:00"
+    },
+    {
+      "id": "0c02cbf3a77a96a1",
+      "kind": "podcast",
+      "title": "Is Screen Time as Poisonous as We Think? (Update)",
+      "show": "Freakonomics Radio",
+      "minutes": 40.833333333333336,
+      "description": "Young people have been reporting a sharp rise in anxiety and depression. This maps neatly onto the global rise of the smartphone. Some researchers are convinced that one is causing the other. But in this episode, first published in 2024, we ask: how strong is the evidence?",
+      "audio_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4",
+      "page_url": "https://freakonomics.com",
+      "image": "https://image.simplecastcdn.com/images/2be48404-a43c-4fa8-a32c-760a3216272e/fab1584e-8ea9-4efa-9650-5e595861b2cd/3000x3000/image.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "Do smartphones really drive teen anxiety? Weighing the actual evidence",
+      "topic": "Science",
+      "added": "2026-12-16T06:45:45.240805+00:00"
+    },
+    {
+      "id": "72faadbd153f603b",
+      "kind": "podcast",
+      "title": "Terrestrials: The Dark",
+      "show": "Radiolab",
+      "minutes": 40.96666666666667,
+      "description": "Why have some of history\u2019s brightest minds believed that darkness shouldn\u2019t exist?",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/2de97928-5970-4b74-8813-c6d07baf7385/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=2de97928-5970-4b74-8813-c6d07baf7385&feed=EmVW7VGp",
+      "page_url": "https://www.radiolab.org",
+      "image": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "Why some of history's brightest minds believed darkness shouldn't exist",
+      "topic": "Science",
+      "added": "2026-12-16T06:45:46.240805+00:00"
+    },
+    {
+      "id": "91407cb897dc6fe0",
+      "kind": "podcast",
+      "title": "The Rise of the Rockefellers",
+      "show": "American History Hit",
+      "minutes": 47.21666666666667,
+      "description": "<p>The Rockefeller family is an iconic institution. But how did John D. Rockefeller become the world\u2019s first billionaire? Was he an impressive captain of industry, or a robber baron who rigged the system at the height of the Gilded Age?</p><br /><p>Our guest today is Chris Nichols, Professor of History and Wayne Woodrow Hayes Chair in National Security Studies at the Ohio State University.</p><br /><p>Produced by Charlotte Burholt. Edited by Hannah Feodorov. Senior Producer was Freddy Chick.</p><br /><p>Sign up to History Hit for hundreds of hours of original documentaries, with a new release every week and ad-free podcasts. Sign up at <u><a href=\"https://www.historyhit.com/subscribe\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.historyhit.com/subscribe</a></u>. </p><br /><p><u>You can take part in our listener survey<a href=\"https://www.surveymonkey.co.uk/r/6FFT7MK\" rel=\"noopener noreferrer\" target=\"_blank\"> here</a>.</u></p><br /><p>All music from Epidemic Sounds.</p><br /><p>American History Hit is a History Hit podcast.</p><br /><p><strong>History Hit is part of Little Dot Studios, a Certified B Corp\u2122</strong></p> <hr /><p style=\"color: grey; font-size: 0.75em;\"> Hosted on Acast. See <a href=\"https://acast.com/privacy\" rel=\"noopener noreferrer\" style=\"color: grey;\" target=\"_blank\">acast.com/privacy</a> for more information.</p>",
+      "audio_url": "https://sphinx.acast.com/p/open/s/62c7fb2a7acf3900129dffa7/e/6b1abefadec3a773eded058f/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=4QVJYLufTGUKyGwx_su0GpwVaTlwL5cc660wZ4AVTWQ",
+      "page_url": "https://shows.acast.com/american-history-hit/episodes/the-rise-of-the-rockefellers",
+      "image": "https://assets.pippa.io/shows/62c7fb2a7acf3900129dffa7/1661247079759-503f1e36920dca9c172c0eb16bbdc624.jpeg",
+      "bytes": 0,
+      "why": "Captain of industry or robber baron? How Rockefeller became the first billionaire",
+      "topic": "History",
+      "added": "2026-12-16T06:45:47.240805+00:00"
+    },
+    {
+      "id": "0034d3cccab078b5",
+      "kind": "podcast",
+      "title": "The Next Big Shift in How We Use AI",
+      "show": "The AI Daily Brief: Artificial Intelligence News and Analysis",
+      "minutes": 27.966666666666665,
+      "description": "<p>OpenAI\u2019s new Skydive has some early users declaring that we finally have Jarvis. Others are convinced that most people will never use it. NLW explores the debate and what it reveals about the rapidly evolving relationship between humans and AI agents. In the headlines: TIME Person of the Year, OpenAI\u2019s \u201calien\u201d math, and Elon Musk 64-foot wall.</p><p><strong>YEAR END LISTENER SURVEY: </strong><a href=\"https://aidailybrief.ai/listener-survey\">\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://aidailybrief.ai/listener-survey\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060</a></p><p>How We Got Here - <strong>New Episode: How Secret Codes Hold Up the World (and Why AI is Shaking Them)</strong>Spotify: <a href=\"https://open.spotify.com/episode/61ZFURQLXNViY4cxDIXKB9\">\u2060https://open.spotify.com/episode/61ZFURQLXNViY4cxDIXKB9\u2060</a>Apple: <a href=\"https://podcasts.apple.com/us/podcast/how-secret-codes-hold-up-the-world-and-why-ai-is-shaking-them/id6822359990?i=1000807401978\">\u2060https://podcasts.apple.com/us/podcast/how-secret-codes-hold-up-the-world-and-why-ai-is-shaking-them/id6822359990?i=1000807401978\u2060</a></p><p><br /></p><p><strong>Brought to you by:</strong></p><p><strong>KPMG</strong> \u2013 New KPMG and UT Austin research shows what separates \u201cAI Amplifiers\u201d from everyone else. Learn more at <a href=\"https://kpmg.com/us/en/articles/2026/ai-redefining-career-success-empower-your-talent-thrive.html?utm_source=the_ai_daily_brief&amp;utm_medium=native&amp;utm_content=podcast&amp;utm_campaign=701dV00000aMKrPQAW&amp;cid=701dV00000aMKrPQAW\">\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2026",
+      "audio_url": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
+      "page_url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+      "bytes": 0,
+      "why": "OpenAI's Skydive: true Jarvis moment or an agent most people won't use?",
+      "topic": "AI",
+      "added": "2026-12-16T06:45:48.240805+00:00"
+    },
+    {
+      "id": "36e5f0080c6fa6ee",
+      "kind": "podcast",
+      "title": "How the U.S. is modernizing its nuclear weapons arsenal",
+      "show": "Science Friday",
+      "minutes": 12.366666666666667,
+      "description": "The National Nuclear Security Administration is pushing to speed up a $2 trillion renovation of the U.S. nuclear arsenal.",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/pdst.fm/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/ac8e2039-dfef-4938-b66a-c2f58f4b7599/episodes/d712c4eb-a56f-486e-adcf-3fd922280020/audio/128/default.mp3?aid=rss_feed&awCollectionId=ac8e2039-dfef-4938-b66a-c2f58f4b7599&awEpisodeId=d712c4eb-a56f-486e-adcf-3fd922280020&feed=h18ZIZD_",
+      "page_url": "https://www.wnycstudios.org/podcasts/science-friday",
+      "image": "https://image.simplecastcdn.com/images/b99b6401-4efd-485f-b744-84da8d6c14f6/88d16dd9-fbeb-4b94-acd3-e9871b5060cc/3000x3000/sciencefriday-showsquare-2025-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "Inside the push to speed up a $2 trillion overhaul of US nuclear weapons",
+      "topic": "News",
+      "added": "2026-12-16T06:45:49.240805+00:00"
     }
   ]
 }
