@@ -979,6 +979,10 @@
     "cd12986942569ca0": {
       "title": "Planet Money: The rise of gift guides and the shop slop industrial complex",
       "added": "2026-12-16T19:16:41.798333+00:00"
+    },
+    "345bad560ae59a67": {
+      "title": "Odd Lots: What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "added": "2026-12-17T11:00:35.317658+00:00"
     }
   },
   "feed": [
@@ -4656,6 +4660,21 @@
       "why": "The affiliate-money machine behind the flood of online gift guides",
       "topic": "Media economics",
       "added": "2026-12-16T19:16:41.798333+00:00"
+    },
+    {
+      "id": "345bad560ae59a67",
+      "kind": "podcast",
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+      "show": "Odd Lots",
+      "minutes": 50.53333333333333,
+      "description": "<p>Let's say you want to train a model. Or let's say you need some access to GPUs. You know that there are all these clouds out there selling access, but figuring out how to rent capacity from them might be difficult. Modal is a startup that allows anyone to register an account and immediately get access to GPUs. But that means they themselves have to go out and secure access to the compute that they then re-sell. Today, we talk to the Modal's co-founder and CEO Erik Bernhardsson about building out a company that offers cloud infrastructure for AI compute, which involves cutting deals with neoclouds, some of which we've never even heard of. We also talk about the sorts of customers his company serves (from biotech to meteorology services), GPU rental group chats, why the demand for open-source models will eventually increase, why the GPU market is not unlike the freight brokerage market, and if chip prices are actually going down.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-15/morgan-stanley-goldman-data-center-debt-fees-top-energy-deals?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Morgan Stanley, Goldman Data Center Debt Fees Top Energy</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">AI Data Center Tax Pushed by Progres\u2026",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f2baaa70-2619-4ea0-8b0b-b5220152993f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "page_url": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute",
+      "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
+      "bytes": 0,
+      "why": "",
+      "topic": "AI",
+      "added": "2026-12-17T11:00:35.317658+00:00"
     }
   ]
 }
