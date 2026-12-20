@@ -1175,129 +1175,41 @@
     "7eb0e2e7c48f1280": {
       "title": "Dan Snow's History Hit: The Secrets and Scandals of Hampton Court Palace with Lucy Worsley",
       "added": "2026-12-20T11:01:03.147119+00:00"
+    },
+    "b334e9d4ad449de8": {
+      "title": "Motley Fool Hidden Gems Investing: An Oxford AI Ethicist Says the Most Dangerous Thing About AI Isn't What You Think",
+      "added": "2026-12-20T19:08:05.782544+00:00"
+    },
+    "2c4905a9c4aac2a7": {
+      "title": "How I Built This with Guy Raz: Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)",
+      "added": "2026-12-20T19:08:06.782544+00:00"
+    },
+    "3eded557868688d8": {
+      "title": "History Daily: The Korematsu Case",
+      "added": "2026-12-20T19:08:07.782544+00:00"
+    },
+    "b0ec0568a77bcadf": {
+      "title": "Science Friday: Meet the 'mad scientist' headed to Congress",
+      "added": "2026-12-20T19:08:08.782544+00:00"
+    },
+    "89ea3e6b8f966be1": {
+      "title": "The Prof G Pod with Scott Galloway: The Week: OpenAI in Second Place, Putin\u2019s G20 Win, and the Case Against Nvidia",
+      "added": "2026-12-20T19:08:09.782544+00:00"
+    },
+    "8ca4ce93992ebd1c": {
+      "title": "The Vergecast: Nvidia\u2019s China problem keeps getting worse",
+      "added": "2026-12-20T19:08:10.782544+00:00"
+    },
+    "e3a45840e9892602": {
+      "title": "All-In with Chamath, Jason, Sacks & Friedberg: Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "added": "2026-12-20T19:08:11.782544+00:00"
+    },
+    "b2d17410923b3369": {
+      "title": "Stuff You Missed in History Class: SYMHC Classics: Leo Baekeland, The Father of Plastics",
+      "added": "2026-12-20T19:08:12.782544+00:00"
     }
   },
   "feed": [
-    {
-      "id": "2dbf18cdd8c79d66",
-      "kind": "podcast",
-      "title": "#505 \u2014 The Greatest Grift",
-      "show": "Making Sense with Sam Harris",
-      "minutes": 22.333333333333332,
-      "description": "<p dir=\"ltr\">Sam Harris speaks with Jonathan Swan about Donald Trump's second term. They discuss <a href=\"https://link.amazon/B0gR3blr5\" rel=\"noopener\" target=\"_blank\">Swan's new book with Maggie Haberman</a>, the alternate reality Trump creates around himself, why scandals don't stick, corruption and the midterms, cult-like devotion, Stephen Miller's power, the politicization of the DOJ, Elon Musk and DOGE, the reinstatement of Jensen Huang at Nvidia, Trump's affinity for strongmen, and other topics.</p> <p dir=\"ltr\">If the Making Sense podcast logo in your player is BLACK, you can SUBSCRIBE to gain access to all full-length episodes at <a href=\"http://samharris.org/subscribe\" rel=\"noopener\" target=\"_blank\">samharris.org/subscribe</a>.</p> <p> </p>",
-      "audio_url": "https://traffic.libsyn.com/secure/wakingup/505_MS_Jonathan_Swan_paywall.mp3?dest-id=480596",
-      "page_url": "https://wakingup.libsyn.com/505-the-greatest-grift",
-      "image": "https://static.libsyn.com/p/assets/0/9/7/e/097e1e1107a7009a/MAKING_SENSE_MASTER.png",
-      "bytes": 0,
-      "why": "Jonathan Swan, Maggie Haberman's co-author, gives Sam Harris an insider's analysis of Trump's second term and why the scandals don't stick. It's tight context, not a recap, and fits a single commute at 22 minutes.",
-      "topic": "News/Politics",
-      "added": "2026-11-29T11:01:13.636083+00:00"
-    },
-    {
-      "id": "93c3b471ac733246",
-      "kind": "podcast",
-      "title": "Wikipedia: Jimmy Wales. The Man Who Trusted Strangers to Build an Encyclopedia (2018)",
-      "show": "How I Built This with Guy Raz",
-      "minutes": 42.0,
-      "description": "While running an internet search business in the late 1990s, Jimmy Wales began exploring an ambitious idea: an encyclopedia built for the web. His first attempt relied on experts and moved painfully slowly. But in 2001, he launched Wikipedia, inviting volunteers to write, edit, and fact-check articles on virtually any subject. What began as a radical experiment grew into one of the world's largest reference resources, built by volunteers and freely accessible to anyone with an internet connection. What You\u2019ll Learn Why Jimmy\u2019s first attempt at an online encyclopedia produced just 21 articles in a year\u2014and how opening it to everyone changed everything How a lack of money to hire moderators pushed Wikipedia\u2019s volunteers to develop their own rules How a Christmas Day server failure motivated readers to donate nearly $30,000 in two weeks Why Jimmy refused to run ads on Wikipedia, even when the project desperately needed money Production Credits How I Built This is produced by Podcast Pointman and part of the Vox Media Podcast Network. Follow How I Built This: YouTube \u2192 @HowIBuiltThis Instagram \u2192 @howibuiltthis X \u2192 @HowIBuiltThis Facebook \u2192 How I Built This Follow Guy Raz: Instagram \u2192 @guy.raz X \u2192 @guyraz Substack \u2192 guyraz.substack.com Website \u2192 guyraz.com Learn more about your ad choices. Visit podcastchoices.com/adchoices. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5702291377.mp3",
-      "page_url": "",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "bytes": 0,
-      "why": "Jimmy Wales tells the story of how Wikipedia beat the expert model by trusting strangers, a classic founder story in the spirit of Acquired.",
-      "topic": "Business/Tech history",
-      "added": "2026-11-29T11:01:14.636083+00:00"
-    },
-    {
-      "id": "e4b618cb37852be2",
-      "kind": "podcast",
-      "title": "726. The Death of Captain Cook: Massacre on the Beach (Part 2)",
-      "show": "The Rest Is History",
-      "minutes": 78.7,
-      "description": "What happened when Captain Cook landed on Hawaii? Did he and his men violently attack the indigenous Polynesian people? Was Cook considered a god? And, how was he gruesomely killed\u2026?&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Join Dominic and Tom as they reach the bloody conclusion of Captain Cook\u2019s remarkable life.&nbsp;&nbsp; \u2060Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more\u2060. To read our new newsletter, sign up at:&nbsp;\u2060\u2060therestishistory.com/newsletters\u2060\u2060 _______ Sign up to Revolut at revolut.com/trih and get \u00a320 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Revpoints T&amp;C's apply. _______ Advertise with us:&nbsp;\u2060Partnerships@goalhanger.com\u2060 _______ Twitter: @TheRestHistory @holland_tom @dcsandbrook Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp; Social Producer: Harry Balden Producers: Tabby Syrett & Aaliyah Akude&nbsp; Senior Producer: Callum Hill&nbsp;&nbsp; Executive Producer: Dom Johnson Learn more about your ad choices. Visit podcastchoices.com/adchoices",
-      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT2770007115.mp3",
-      "page_url": "",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/00c0a118-2426-11ee-b258-73d331d0123b/image/fc1621e5c07895ac8ebabab7c8e2e40d.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "bytes": 0,
-      "why": "Dominic and Tom wrap up Captain Cook's death in Hawaii, sorting myth (was he a god?) from what really happened on the beach.",
-      "topic": "History",
-      "added": "2026-11-29T11:01:15.636083+00:00"
-    },
-    {
-      "id": "a96de1a82402c172",
-      "kind": "podcast",
-      "title": "The Dawn of Synthetic Cells with Kate Adamala",
-      "show": "StarTalk with Neil deGrasse Tyson",
-      "minutes": 58.166666666666664,
-      "description": "What do you learn from creating life from scratch? Neil deGrasse Tyson and cohosts Harrison Greenbaum and Gary O\u2019Reilly learn about mirror life, the first synthetic cell with a complete life cycle, and what we can do with it with biochemist Kate Adamala. Plus, how can synthetic cells help us solve climate change?",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/8b62332a-56b8-4d25-b175-1e588b078323/episodes/28a4d9a9-5b19-4ab6-bb20-0c840cdb81d4/audio/128/default.mp3?aid=rss_feed&awCollectionId=8b62332a-56b8-4d25-b175-1e588b078323&awEpisodeId=28a4d9a9-5b19-4ab6-bb20-0c840cdb81d4&feed=4T39_jAj",
-      "page_url": "siriusxm.com",
-      "image": "https://image.simplecastcdn.com/images/5b7d8c77-15ba-4eff-a999-2e725db21db5/2b201827-3634-43a1-aa2d-394a4304280f/3000x3000/ii-lpimppkh1.jpg?aid=rss_feed",
-      "bytes": 0,
-      "why": "Biochemist Kate Adamala explains the first synthetic cell with a full life cycle, and why mirror life worries some scientists. It's cutting-edge science from the person doing the work.",
-      "topic": "Science",
-      "added": "2026-11-29T11:01:16.636083+00:00"
-    },
-    {
-      "id": "c28e031af5dd8c56",
-      "kind": "podcast",
-      "title": "697. Whose Game Are You Playing?",
-      "show": "Freakonomics Radio",
-      "minutes": 60.03333333333333,
-      "description": "The philosopher Thi Nguyen says that playing games brings meaning to life. But he thinks our obsession with score-keeping \u2014 G.P.A.s, Twitter likes, step counts \u2014 has us all playing someone else\u2019s game. His prescription: more grasshopper, less ant. (Part three of a series, \"We Are All Gamers Now.\")",
-      "audio_url": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/9eaecef9-93dd-42c7-b931-4f06bb173eaf/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=9eaecef9-93dd-42c7-b931-4f06bb173eaf&feed=Y8lFbOT4",
-      "page_url": "https://freakonomics.com",
-      "image": "https://image.simplecastcdn.com/images/2be48404-a43c-4fa8-a32c-760a3216272e/fab1584e-8ea9-4efa-9650-5e595861b2cd/3000x3000/image.jpg?aid=rss_feed",
-      "bytes": 0,
-      "why": "Philosopher Thi Nguyen argues that metrics like GPAs, likes and step counts have us playing someone else's game. It's a sharp ideas episode from Freakonomics.",
-      "topic": "Ideas",
-      "added": "2026-11-29T11:01:17.636083+00:00"
-    },
-    {
-      "id": "e37ffb92e6d3e039",
-      "kind": "podcast",
-      "title": "How a record El Ni\u00f1o is hitting your wallet",
-      "show": "The Indicator from Planet Money",
-      "minutes": 10.083333333333334,
-      "description": "Today we're bringing you an episode from our friends at Short Wave on the economic toll this year's El Ni\u00f1o could have. <br /><br />Peru's anchovy industry, the largest single-species fishery in the world, is being rocked by the ongoing El Ni\u00f1o . It's not the first time the fishery has been impacted by the natural weather phenomenon \u2014 El Ni\u00f1o gets its name from Peruvian fishermen. And it's a stark reminder of the reverberating economic consequences of El Ni\u00f1o events, which can cost the global economy <a href=\"https://www.science.org/doi/10.1126/science.adf2983\" target=\"_blank\">trillions of dollars</a>.<br /><br /><strong>Your Next Listen <br /></strong>\u2013<a href=\"http://lnk.to/j0AucN\" target=\"_blank\">Insurance in the time of climate change</a> <br />\u2013Over 2,000 episodes in <a href=\"https://app.npr.org/aggregation/510325\" target=\"_blank\">our archive on the NPR App</a><br /><br /><strong>Connect with The Indicator from Planet Money<br /></strong>\u2013<a href=\"https://npr.org/indicatornewsletter\" target=\"_blank\">The Indicator newsletter</a> \u2014 a weekly roundup of news, ideas and staff picks. <br />\u2013<a href=\"https://www.instagram.com/planetmoney/?hl=en\" target=\"_blank\">Instagram</a>, <a href=\"https://www.tiktok.com/@planetmoney\" target=\"_blank\">TikTok</a> and <a href=\"https://www.youtube.com/playlist?list=PLiWlgFyO9hsMut185wEh-5F9YMUF6wqar\" target=\"_blank\">YouTube</a> <br />\u2013Find the <a href=\"https://lnk.to/i3AukBdDWE\" target=\"_blank\">Planet Money book</a> <br />\u2013Find the <a href=\"http\u2026",
-      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
-      "page_url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
-      "image": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
-      "bytes": 0,
-      "why": "In 10 minutes, this shows how El Ni\u00f1o ripples from Peru's anchovy fishery out to global prices. It's a short, smart economics listen.",
-      "topic": "Economics/Climate",
-      "added": "2026-11-29T11:01:18.636083+00:00"
-    },
-    {
-      "id": "b81780fdddf869a5",
-      "kind": "podcast",
-      "title": "How Anthropic Went From Anti-Product to $81B a Year",
-      "show": "The AI Daily Brief: Artificial Intelligence News and Analysis",
-      "minutes": 19.65,
-      "description": "<p>A Thanksgiving extra from my new show, How We Got Here. In 2021, Anthropic was a safety lab meeting in a park, and its founders had ruled out selling anything. Five years later it was bringing in $81 billion a year. This excerpt from this week's episode covers how that happened: the chatbot they wouldn't release, the investor who turned out to be a fraud, and the bet on coding that changed the business of AI.</p><p>Show: https://howwegothere.com/</p><p>Full episode link: Spotify: <a href=\"https://open.spotify.com/episode/1MJpqbn3HWleuU9fUoeCX7\">\u2060\u2060https://open.spotify.com/episode/1MJpqbn3HWleuU9fUoeCX7\u2060\u2060</a>Apple: <a href=\"https://podcasts.apple.com/us/podcast/how-anthropic-went-from-ai-safety-outcast-to-the/id6822359990?i=1000803569349\">\u2060\u2060https://podcasts.apple.com/us/podcast/how-anthropic-went-from-ai-safety-outcast-to-the/id6822359990?i=1000803569349\u2060\u2060</a></p><p><br /></p>",
-      "audio_url": "https://anchor.fm/s/f7cac464/podcast/play/130104672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437622914-44100-2-85d3ae3be3d62.mp3",
-      "page_url": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-Anthropic-Went-From-Anti-Product-to-81B-a-Year-e3t0vt0",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-      "bytes": 0,
-      "why": "This traces how Anthropic went from a no-product safety lab to $81B a year in revenue. It's useful background on the company behind this week's IPO headlines.",
-      "topic": "AI business",
-      "added": "2026-11-29T11:01:19.636083+00:00"
-    },
-    {
-      "id": "26d540c5302ef717",
-      "kind": "podcast",
-      "title": "Immune cells",
-      "show": "In Our Time",
-      "minutes": 54.85,
-      "description": "<p>Every day, billions of specialised cells work to protect your body from harm. From the common cold and infections to cuts and scrapes or cancerous cells, our bodies deal with a range of potential threats and risks as we move through the world. The immune system is a complex and carefully orchestrated network connecting organs, tissues, and billions of specialised cells. Those cells have a variety of different roles as they respond to pathogens or harm, including engulfing microbes, identifying damage, or producing antibodies. Misha Glenny and his guests examine the different types of cells involved in an immune response, how they know what to respond to, and what happens when those cells aren\u2019t working as they should. This In Our Time episode discusses why our immune cells are vital to life \u2013 both for us as individuals, and as a species. The discussion explores the interconnected nature of the immune system, and what we know actually affects the way our immune cells function.</p><p>With</p><p>Sheena Cruickshank Professor of Immunology at the University of Manchester</p><p>Dan Davis Author and Professor of Immunology at Imperial College London</p><p>And</p><p>Emily Gwyer Findlay Professor of Inflammation Biology at the University of Southampton</p><p>Producer: Martha Owen</p><p>Reading list: Daniel M Davis, \u2018Immune Health: A Myth-Busting Guide\u2019 (Vintage, 2026)</p><p>John Tregoning, \u2018Infectious\u2019 (Oneworld, 2021)</p><p>In Our Time is a BBC Studios production</p><p>A world-cla\u2026",
-      "audio_url": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pk09bm.mp3",
-      "page_url": "http://www.bbc.co.uk/programmes/m0033g1x",
-      "image": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg",
-      "bytes": 0,
-      "why": "Melvyn Bragg and immunologists lay out how your immune cells work, in a rigorous episode that needs no visuals.",
-      "topic": "Science",
-      "added": "2026-11-29T11:01:20.636083+00:00"
-    },
     {
       "id": "19a5bd6b8aaf526e",
       "kind": "podcast",
@@ -5227,6 +5139,126 @@
       "why": "Lucy Worsley on the secrets and scandals inside Henry VIII's palace",
       "topic": "History",
       "added": "2026-12-20T11:01:03.147119+00:00"
+    },
+    {
+      "id": "b334e9d4ad449de8",
+      "kind": "podcast",
+      "title": "An Oxford AI Ethicist Says the Most Dangerous Thing About AI Isn't What You Think",
+      "show": "Motley Fool Hidden Gems Investing",
+      "minutes": 22.516666666666666,
+      "description": "Everyone is talking about what AI can do. Dr. Carissa Veliz is asking what it's doing to us. Motley Fool analyst Rachel Warren talks with Dr. Carissa Veliz \u2014 Oxford professor, AI ethicist, and author of Prophecy \u2014 about why the self-fulfilling prophecy is one of the most underappreciated risks in modern markets, what the turkey who collected data every day until Thanksgiving can teach investors about confirmation bias, and why the companies most likely to survive the AI era aren't the ones deploying the most AI \u2014 they're the ones knowing when not to use it at all.&nbsp; Host: Rachel Warren Guest: Dr. Carissa Veliz, Associate Professor, Institute for Ethics and AI, University of Oxford Producers: Bart Shannon, Lauren Budabin&nbsp; Disclosure: Advertisements are sponsored content and provided for informational purposes only. The Motley Fool and its affiliates (collectively, \u201cTMF\u201d) do not endorse, recommend, or verify the accuracy or completeness of the statements made within advertisements. TMF is not involved in the offer, sale, or solicitation of any securities advertised herein and makes no representations regarding the suitability, or risks associated with any investment opportunity presented. Investors should conduct their own due diligence and consult with legal, tax, and financial advisors before making any investment decisions. TMF assumes no responsibility for any losses or damages arising from this advertisement. We\u2019re committed to transparency: All personal opinions \u2026",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/211/traffic.megaphone.fm/ARML8541460499.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/d5d3fe2c-7db8-11ee-933e-23f3a64aa2d4/image/e7ad68926514ed5228ef574fd3a3401b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Oxford ethicist Carissa V\u00e9liz on AI predictions as self-fulfilling prophecies",
+      "topic": "AI",
+      "added": "2026-12-20T19:08:05.782544+00:00"
+    },
+    {
+      "id": "2c4905a9c4aac2a7",
+      "kind": "podcast",
+      "title": "Whole Foods Market: John Mackey. The Hippie Who Took Organic Food Mainstream (2017)",
+      "show": "How I Built This with Guy Raz",
+      "minutes": 45.88333333333333,
+      "description": "In 1978, John Mackey and his girlfriend raised $45,000 to open a vegetarian grocery store in an old Austin house. Neither had much business experience, and they lost half their startup money in the first year. But that experiment became the foundation for Whole Foods Market\u2014a company that helped bring natural and organic food out of the counterculture and into Americans\u2019 everyday shopping carts. What You\u2019ll Learn: How John learned the grocery business as he went, turning a $23,000 first-year loss into a store that could actually make a profit Why John agreed to stock meat, beer, and wine, and what it took to let go of his original vegetarian vision How customers, employees, and investors pitched in after an uninsured flood, getting Whole Foods back in business in just 30 days What went wrong when Whole Foods opened its third store, and why a bigger business suddenly became a money-losing one Why John chose a public offering to keep venture capital investors from gaining control of Whole Foods and deciding its future Follow How I Built This YouTube \u2192 @HowIBuiltThis Instagram \u2192 @howibuiltthis X \u2192 @HowIBuiltThis Facebook \u2192 How I Built This Follow Guy Raz: Instagram \u2192 @guy.raz X \u2192 @guyraz Substack \u2192 guyraz.substack.com Website \u2192 guyraz.com Production Credits Our show is produced by Podcast Pointman and part of the Vox Media Podcast Network. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1643971718.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/0c36921a-c8b9-11f1-9bb5-c3ba2f4daa29/image/208e047865f4a69316c33e1fc4b6fd1b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "John Mackey's $45K vegetarian shop that nearly failed, then became Whole Foods",
+      "topic": "Business history",
+      "added": "2026-12-20T19:08:06.782544+00:00"
+    },
+    {
+      "id": "3eded557868688d8",
+      "kind": "podcast",
+      "title": "The Korematsu Case",
+      "show": "History Daily",
+      "minutes": 16.583333333333332,
+      "description": "<p>December 18, 1944. In a controversial judgment, the U.S. Supreme Court upholds the racist treatment of Japanese Americans during World War Two. This episode originally aired in 2025.</p> <ul> <li>Ad-free listening: <a href=\"https://intohistory.com/?utm_source=hdly_feed&amp;utm_medium=podcast_notes&amp;utm_campaign=episode_notes&amp;utm_content=into_history\"> IntoHistory.com</a> or <a href=\"https://www.noiser.com/noiser-plus?utm_source=hdly_feed&amp;utm_medium=podcast_notes&amp;utm_campaign=episode_notes&amp;utm_content=noiser_plus\"> Noiser.com/plus</a></li> <li>Tour dates, socials and more from Lindsay: <a href=\"https://lindsayagraham.com/?utm_source=hdly_feed&amp;utm_medium=podcast_notes&amp;utm_campaign=episode_notes&amp;utm_content=lindsay\"> lindsayagraham.com</a></li> <li>Test your history knowledge! <a href=\"https://quiz.historydaily.com/?utm_source=hdly_feed&amp;utm_medium=podcast_notes&amp;utm_campaign=episode_notes&amp;utm_content=quiz\"> quiz.historydaily.com</a></li> <li>Transcripts and more daily history: <a href=\"https://www.historydaily.com/?utm_source=hdly_feed&amp;utm_medium=podcast_notes&amp;utm_campaign=episode_notes&amp;utm_content=site\"> historydaily.com</a></li> </ul> <p> </p> <p>History Daily is a co-production of <u><a href=\"https://airship.fm/?utm_source=hdly_feed&amp;utm_medium=podcast_notes&amp;utm_campaign=episode_notes&amp;utm_content=airship\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Airship</a></u> and <u><a href=\"https://www.noiser.com\u2026",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/c1941e46-1f07-47f5-b159-ee76088f0a4c/HDLY-261218-rerun-261123-wls.mp3?dest-id=5621104",
+      "page_url": "https://c1941e46-1f07-47f5-b159-ee76088f0a4c.libsyn.com/the-korematsu-case-1",
+      "image": "https://static.libsyn.com/p/assets/2/8/5/5/285532e32e8d36805f2e77a3093c12a1/rtfill.jpg",
+      "bytes": 0,
+      "why": "How the Supreme Court upheld Japanese American internment, and why it still matters",
+      "topic": "History",
+      "added": "2026-12-20T19:08:07.782544+00:00"
+    },
+    {
+      "id": "b0ec0568a77bcadf",
+      "kind": "podcast",
+      "title": "Meet the 'mad scientist' headed to Congress",
+      "show": "Science Friday",
+      "minutes": 18.05,
+      "description": "Frustrated with federal attacks on science, microbiologist Jasmine Clark made the switch to politics. Now she\u2019s headed to the House.",
+      "audio_url": "https://pscrb.fm/rss/p/mgln.ai/e/14/pdst.fm/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/ac8e2039-dfef-4938-b66a-c2f58f4b7599/episodes/301894f9-45e3-4fb3-8cd4-b90f22359345/audio/128/default.mp3?aid=rss_feed&awCollectionId=ac8e2039-dfef-4938-b66a-c2f58f4b7599&awEpisodeId=301894f9-45e3-4fb3-8cd4-b90f22359345&feed=h18ZIZD_",
+      "page_url": "https://www.wnycstudios.org/podcasts/science-friday",
+      "image": "https://image.simplecastcdn.com/images/b99b6401-4efd-485f-b744-84da8d6c14f6/88d16dd9-fbeb-4b94-acd3-e9871b5060cc/3000x3000/sciencefriday-showsquare-2025-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "A microbiologist fed up with attacks on science swaps the lab for the House",
+      "topic": "Science & politics",
+      "added": "2026-12-20T19:08:08.782544+00:00"
+    },
+    {
+      "id": "89ea3e6b8f966be1",
+      "kind": "podcast",
+      "title": "The Week: OpenAI in Second Place, Putin\u2019s G20 Win, and the Case Against Nvidia",
+      "show": "The Prof G Pod with Scott Galloway",
+      "minutes": 27.2,
+      "description": "George Hahn connects the dots across the week\u2019s biggest stories: How OpenAI went from the industry\u2019s \u201cCoke\u201d to its \u201cPepsi,\u201d what U.S. officials at the G20 missed as they cozied up to the Russians, and why a divorce lawyer thinks couples should check in with each other more often. We\u2019d love your feedback as we build this show! Let us know what you think: info@profgmedia.com. Join Revolut and get $40 by clicking here: https://get.revolut.com/z4lF/profg Offer expires 6 months from 12/17/2026. Exclusions apply. $40 bonus paid by Revolut, subject to the terms and conditions found here: https://get.revolut.com/z4lF/profg Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5114820043.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e36115c4-4db6-11ea-be1c-87cdcc67bd9e/image/e7d26304ba7c0a36998a6005e95de6b3.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "OpenAI slipping to 'Pepsi,' Putin's G20 win, and the bear case on Nvidia",
+      "topic": "News analysis",
+      "added": "2026-12-20T19:08:09.782544+00:00"
+    },
+    {
+      "id": "8ca4ce93992ebd1c",
+      "kind": "podcast",
+      "title": "Nvidia\u2019s China problem keeps getting worse",
+      "show": "The Vergecast",
+      "minutes": 90.75,
+      "description": "It\u2019s the last Friday episode of 2026! David and Nilay celebrate by watching and discussing a Senate hearing featuring Commerce Secretary Howard Lutnick trying to explain what's going on with Nvidia and China. Then the hosts dig into ChatGPT Skydive, and whether an elaborate hack can ever be the future of AI. Finally, it's time for Brendan Carr is a Dummy, and a moment to revisit our 2026 predictions. We did\u2026 medium. Join us for a live taping of The Vergecast at CES in Las Vegas, January 7 @ 6:30pm at The Brooklyn Bowl. With free food, free drinks, and free bowling! It\u2019s always a blast. RSVP at http://theverge.com/vergecastlive Further reading: \u2060OpenAI claims ChatGPT will use your computer faster than you can with Skydive\u2060 \u2060ChatGPT\u2019s Skydive desktop voice control is a wild glimpse of the future\u2060 \u2060The end of OpenAI, and other 2026 predictions\u2060 \u2060Congress found a guy they\u2019re madder at than Jensen Huang&nbsp;\u2060 Subscribe to The Verge for unlimited access to theverge.com, subscriber-exclusive newsletters, and our ad-free podcast feed. We love hearing from you! Email your questions and thoughts to vergecast@theverge.com or call us at 866-VERGE11. 00:33&nbsp;Vergecast Intro and Agenda 01:26&nbsp;Lutnick Hearing Fallout 03:10&nbsp;John Kennedy Clip Breakdown 05:49&nbsp;Blame Game and Infighting 09:41&nbsp;Nvidia Leadership Crisis 10:58&nbsp;Alice Wong Indictment Bombshell 13:40&nbsp;What Comes Next for Hearings 15:16&nbsp;OpenAI Skydive Launch 16:19&nbsp;Permissions and Privacy Concern\u2026",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP3002729983.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e4c412e6-e1f0-11e8-9bde-83f9d376f059/image/fa367fa8b1b6ca01fc4b8c34d83ba4d8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Nvidia's deepening China mess, plus the security worries around ChatGPT Skydive",
+      "topic": "Tech",
+      "added": "2026-12-20T19:08:10.782544+00:00"
+    },
+    {
+      "id": "e3a45840e9892602",
+      "kind": "podcast",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "show": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "minutes": 77.7,
+      "description": "<p>(0:00) Bestie intros!</p> <p>(0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem</p> <p>(23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction</p> <p>(40:35) Mamdani scores big win over Amazon in NYC over DSP drivers</p> <p>(49:55) Reacting to Warren Buffett's leaked $160B will</p> <p>Follow the besties:</p> <p><a href=\"https://x.com/chamath\">https://x.com/chamath</a></p> <p><a href=\"https://x.com/Jason\">https://x.com/Jason</a></p> <p><a href=\"https://x.com/DavidSacks\">https://x.com/DavidSacks</a></p> <p><a href=\"https://x.com/friedberg\">https://x.com/friedberg</a></p> <p>Follow on X:</p> <p><a href=\"https://x.com/theallinpod\">https://x.com/theallinpod</a></p> <p>Follow on Instagram:</p> <p><a href=\"https://www.instagram.com/theallinpod\">https://www.instagram.com/theallinpod</a></p> <p>Follow on TikTok:</p> <p><a href=\"https://www.tiktok.com/@allin\">https://www.tiktok.com/@allin</a></p> <p>Follow on LinkedIn:</p> <p><a href=\"https://www.linkedin.com/company/allinpod\">https://www.linkedin.com/company/allinpod</a></p> <p>Intro Music Credit:</p> <p><a href=\"https://rb.gy/tppkzl\">https://rb.gy/tppkzl</a></p> <p><a href=\"https://x.com/yung_spielburg\">https://x.com/yung_spielburg</a></p> <p>Intro Video Credit:</p> <p><a href=\"https://x.com/TheZachEffect\">https://x.com/TheZachEffect</a></p> <p>Referenced in the show:</p> <p><a href=\"https://x.com/CBSNews/status/2129988082686476612\">https://x.com/CBSNews/status/2129988082686\u2026",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+      "page_url": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "image": "https://static.libsyn.com/p/assets/a/9/c/b/a9cb4d1dadb1ea21/all-in_logo.png",
+      "bytes": 0,
+      "why": "Lutnick's hearing, Nvidia's rally, and Mamdani's win over Amazon in NYC",
+      "topic": "Tech & markets",
+      "added": "2026-12-20T19:08:11.782544+00:00"
+    },
+    {
+      "id": "b2d17410923b3369",
+      "kind": "podcast",
+      "title": "SYMHC Classics: Leo Baekeland, The Father of Plastics",
+      "show": "Stuff You Missed in History Class",
+      "minutes": 23.316666666666666,
+      "description": "<p>This 2015 episode covers Dr. Leo Baekeland, the inventor of the first synthetic plastic. He was wealthy thanks to his innovation in photograph developing, but his work with phenol and formaldehyde helped usher in the age of plastics.</p><p>See <a href=\"https://omnystudio.com/listener\">omnystudio.com/listener</a> for privacy information.</p>",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/764d931f-d26c-4fa8-bafa-b5240011120c/audio.mp3?utm_source=Podcast&in_playlist=fb626e1f-112c-4246-a40d-ae2701747e7d",
+      "page_url": "https://omny.fm/shows/stuff-you-missed-in-history-class/symhc-classics-leo-baekeland-the-father-of-plastics",
+      "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/image.jpg?t=1749829805&size=Large",
+      "bytes": 0,
+      "why": "Leo Baekeland, the photo-paper millionaire who kicked off the age of plastics",
+      "topic": "History of science",
+      "added": "2026-12-20T19:08:12.782544+00:00"
     }
   ]
 }
