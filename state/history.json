@@ -1207,6 +1207,38 @@
     "b2d17410923b3369": {
       "title": "Stuff You Missed in History Class: SYMHC Classics: Leo Baekeland, The Father of Plastics",
       "added": "2026-12-20T19:08:12.782544+00:00"
+    },
+    "e80366de41934067": {
+      "title": "Odd Lots: Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "added": "2026-12-21T11:00:47.121815+00:00"
+    },
+    "d3715da501f192c6": {
+      "title": "Prof G Markets: The Stock Market\u2019s Wild Ride To Nowhere",
+      "added": "2026-12-21T11:00:48.121815+00:00"
+    },
+    "e22f00f5241fb618": {
+      "title": "The a16z Show: The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+      "added": "2026-12-21T11:00:49.121815+00:00"
+    },
+    "a0f0fb72cac9a972": {
+      "title": "This American Life: 904: There\u2019s a Word for That",
+      "added": "2026-12-21T11:00:50.121815+00:00"
+    },
+    "4e2b6869f03273ae": {
+      "title": "The Rest Is Science: The Day Rome Saw Seven Suns",
+      "added": "2026-12-21T11:00:51.121815+00:00"
+    },
+    "b092cf07f8ede8d9": {
+      "title": "The Rest Is History: 733. Dickens: How He Became Britain\u2019s Greatest Writer (Part 1)",
+      "added": "2026-12-21T11:00:52.121815+00:00"
+    },
+    "f4eeab8de42850eb": {
+      "title": "The Indicator from Planet Money: Financial prepping in the era of tech outages",
+      "added": "2026-12-21T11:00:53.121815+00:00"
+    },
+    "66325b310a2ad681": {
+      "title": "The Intelligence from The Economist: Perfect pitch: top stories of the year",
+      "added": "2026-12-21T11:00:54.121815+00:00"
     }
   },
   "feed": [
@@ -5259,6 +5291,126 @@
       "why": "Leo Baekeland, the photo-paper millionaire who kicked off the age of plastics",
       "topic": "History of science",
       "added": "2026-12-20T19:08:12.782544+00:00"
+    },
+    {
+      "id": "e80366de41934067",
+      "kind": "podcast",
+      "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "show": "Odd Lots",
+      "minutes": 38.38333333333333,
+      "description": "<p>We've been wanting to speak with Adam Tooze about The Wages of Destruction &mdash; which celebrated its 20th anniversary earlier this year &mdash; for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation &mdash; recorded at our NYC live show at City Winery &mdash; Tooze explains to us how he wrote his canonical book on the Nazi economy and how his thinking on it has changed in the two decades since its publication. We also talk about how different technologies &mdash; from search engines to social media to LLMs &mdash; have influenced the way he writes his books, his favorite World War II-era tank, and how AI is changing what it means to be a professor.</p> <p>Read more:<br /><a href=\"https://www.bloomberg.com/news/articles/2026-11-27/ai-boom-hands-lifeline-to-german-industry-rocked-by-car-slump?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">AI Boom Hands Lifeline to German Industry Rocked by Car Slump</a><br /><a href=\"https://www.bloomberg.com/news/articles/2026-12-18/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter?utm_medium=referral&amp;utm_source=podcast&amp;utm_campaign=odd_lots&amp;utm_content=article\">Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter</a></p> <p>Only <a href=\"http://Bloomberg.com\">http://Bloomberg.com</a> subscribers can get the Odd Lots newsletter in their inbox eac\u2026",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "page_url": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+      "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
+      "bytes": 0,
+      "why": "Adam Tooze revisits Wages of Destruction, his history of the Nazi war economy, at 20",
+      "topic": "Economic history",
+      "added": "2026-12-21T11:00:47.121815+00:00"
+    },
+    {
+      "id": "d3715da501f192c6",
+      "kind": "podcast",
+      "title": "The Stock Market\u2019s Wild Ride To Nowhere",
+      "show": "Prof G Markets",
+      "minutes": 64.58333333333333,
+      "description": "Scott Galloway and Ed Elson break down Howard Lutnick\u2019s testimony before the Senate Banking Committee, including what stood out to them, the conflicts of interest surrounding him, and why they think Nvidia\u2019s stock rallied during the hearing. Then, they take stock of the markets and the broader economy as 2026 comes to a close. They also examine the state of the housing and labor markets, and explain why so many Americans are feeling anxious about the economy.&nbsp; Subscribe to the Prof G Markets Youtube Channel&nbsp; Subscribe to the Prof G Markets newsletter&nbsp; Order \"Notes on Being a Man,\" out now Note: We may earn revenue from some of the links we provide. Follow the podcast across socials @profgmarkets Follow Scott on Instagram Follow Ed on Instagram, X and Substack Send us your questions or comments by emailing Markets@profgmedia.com Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8101113780.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/54663ef8-fc08-11ee-a810-5fc7d9606929/image/2dae8d68a17a5cb7298ee425a525ef19.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Lutnick's Senate grilling, his conflicts of interest, and a market rally to nowhere",
+      "topic": "Markets",
+      "added": "2026-12-21T11:00:48.121815+00:00"
+    },
+    {
+      "id": "e22f00f5241fb618",
+      "kind": "podcast",
+      "title": "The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+      "show": "The a16z Show",
+      "minutes": 79.3,
+      "description": "The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture more value than others, and where the marginal returns on AI spend are highest. They discuss organizational change, token budgets, generalized versus specialized models, human-AI complements, and a fundamental economic question: should we think of AI as capital, labor, or an entirely new input to production?",
+      "audio_url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&feed=JGE3yC0V",
+      "page_url": "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m",
+      "image": "https://image.simplecastcdn.com/images/0d97354a-306b-45f5-bf26-a8d81eef47ec/ed2664df-9371-438e-8baf-dd2ee0fdde87/3000x3000/thea16zshow-podcastcoverart-3000x3000.jpg?aid=rss_feed",
+      "bytes": 0,
+      "why": "OpenAI's chief economist on the data behind why some firms capture AI value",
+      "topic": "AI",
+      "added": "2026-12-21T11:00:49.121815+00:00"
+    },
+    {
+      "id": "a0f0fb72cac9a972",
+      "kind": "podcast",
+      "title": "904: There\u2019s a Word for That",
+      "show": "This American Life",
+      "minutes": 60.8,
+      "description": "<p>The chaos, or the magic, that can come from a single word. </p><p><p>Become a <a href=\"https://thisamericanlife.supercast.com/?&amp;utm_source=rss&amp;utm_medium=shownotes\">This American Life Partner</a> to listen ad-free and receive regular bonus episodes. A subscription also <a href=\"https://thisamericanlife.supercast.com/gifts/new?utm_campaign=lifepartners-gift&amp;utm_source=rss&amp;utm_medium=shownotes\">makes a great holiday gift!</a></p></p><p>(00:00:00) Prologue: Guest host Tobin Low talks to producer Valerie Kipnis about the word her mother mistakenly said instead of \u201cblowout\u201d for years, which led to very awkward consequences. (6 minutes)</p><p>(00:06:49) Act One: From a young age, Sabrina Wu was their grandmother\u2019s imperfect translator. After their grandmother got in a car accident, Sabrina decided it was time to come out to her. The only problem was that Sabrina didn\u2019t know all the words to explain. So Sabrina sat down with their grandmother again, this time with a translator, to finish the conversation. (24 minutes)</p><p>(00:30:21) Act Two: Hugh Ryan was a closeted seventh grader who loved his middle school Spanish teacher. That changed the day a classmate called him an offensive word, and his teacher responded with an unforgettable lesson. (12 minutes)</p><p>(00:43:03) Act Three: Mathematicians were left reeling when OpenAI released 722 high-level math papers that solved problems that no one had been able to solve for decades, or even a century. David Kestenba\u2026",
+      "audio_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache",
+      "page_url": "https://www.thisamericanlife.org/904/theres-a-word-for-that",
+      "image": "https://thisamericanlife.org/sites/all/themes/thislife/img/tal-logo-3000x3000.png",
+      "bytes": 0,
+      "why": "The chaos, or the magic, that a single word can set loose",
+      "topic": "Culture",
+      "added": "2026-12-21T11:00:50.121815+00:00"
+    },
+    {
+      "id": "4e2b6869f03273ae",
+      "kind": "podcast",
+      "title": "The Day Rome Saw Seven Suns",
+      "show": "The Rest Is Science",
+      "minutes": 47.45,
+      "description": "Have you ever looked up at the sky and seen seven suns? It sounds impossible, perhaps even supernatural, but this extraordinary and real phenomenon has fascinated observers for centuries. In this episode of The Rest Is Science, Professor Hannah Fry takes Michael Stevens (VSauce) on a journey into the curious world of sun dogs. From medieval warnings and mysterious skies over Renaissance Europe to Ren\u00e9 Descartes, unusual experiments with ice and the discovery of entirely different forms of solid water, this is a story that takes us somewhere neither of them quite expects. We'll explore why ice is slippery, how pressure can transform the structure of water, and why scientists have discovered more than 20 different forms of ice. Some are so extraordinary they may exist deep inside distant planets. But there's one particular atmospheric mystery that refuses to go away. Historical observations suggest something that doesn't quite fit the science we know. Could there be a form of ice hiding in Earth's atmosphere that we've yet to properly explain? ------------------- For more information about Cancer Research UK, their research, breakthroughs and how you can support them, visit https://cancerresearchuk.org/restisscience Cancer Research UK is a registered charity in England and Wales (1089464), Scotland (SC041666), the Isle of Man (1103) and Jersey (247). A company limited by guarantee. Registered company in England and Wales (4325234) and the Isle of Man (5713F). Registered address\u2026",
+      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/GLT6745361703.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/0d68e376-bbe6-11f0-9c0a-3f76ef8f3285/image/498e631bcccecf7132fd56401217f29b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Hannah Fry and Michael Stevens on the real optics behind Rome's 'seven suns'",
+      "topic": "Science",
+      "added": "2026-12-21T11:00:51.121815+00:00"
+    },
+    {
+      "id": "b092cf07f8ede8d9",
+      "kind": "podcast",
+      "title": "733. Dickens: How He Became Britain\u2019s Greatest Writer (Part 1)",
+      "show": "The Rest Is History",
+      "minutes": 80.4,
+      "description": "Why was Charles Dickens\u2019 family history so checkered? How did episodes from his troubled early life inspire famous novels like Oliver Twist and Nicholas Nickleby? What were his early literary triumphs? And, who did he marry\u2026? Join Tom and Dominic as they delve into the early life and influences of one of Britain\u2019s greatest writers: Charles Dickens.&nbsp; \u2060Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more\u2060. To read our new newsletter, sign up at: \u2060\u2060therestishistory.com/newsletters\u2060\u2060 _______ Advertise with us: \u2060Partnerships@goalhanger.com\u2060_______ Sign up to Revolut at revolut.com/trih and get \u00a320 when you spend. 18+, end date 30/06/2027 and promotion T&amp;C's apply. Savings T&amp;C's apply. _______ Check out Ask the Archives at ask-the-archives.com and get started with Claude at Claude.ai/restishistory _______ Twitter: @TheRestHistory @holland_tom @dcsandbrook Video Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp; Social Producer: Harry Balden Producers: Tabby Syrett & Aaliyah Akude&nbsp; Senior Producer: Callum Hill&nbsp;&nbsp; Executive Producer: Dom Johnson Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7965241801.mp3",
+      "page_url": "",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/00c0a118-2426-11ee-b258-73d331d0123b/image/fc1621e5c07895ac8ebabab7c8e2e40d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "bytes": 0,
+      "why": "Dickens's troubled early life and how it fed Oliver Twist and Nickleby",
+      "topic": "History",
+      "added": "2026-12-21T11:00:52.121815+00:00"
+    },
+    {
+      "id": "f4eeab8de42850eb",
+      "kind": "podcast",
+      "title": "Financial prepping in the era of tech outages",
+      "show": "The Indicator from Planet Money",
+      "minutes": 9.883333333333333,
+      "description": "These tech outages got you spooked? You\u2019re not alone! So today on the show, we are doing some digital prepping, hearing from a listener, a mayor, and a past FBI deputy assistant director of cyber. They share how they are staying resilient, and how you can too.<br /><br /><strong>Your Next Listen </strong><br />\u2013<a href=\"http://lnk.to/2Lx7NC\" target=\"_blank\">How bots are overtaking humans online<br /></a>\u2013Over 2,000 episodes in <a href=\"https://app.npr.org/aggregation/510325\" target=\"_blank\">our archive on the NPR App</a><br /><br /><strong>Connect with The Indicator from Planet Money</strong> <br />\u2013<a href=\"https://npr.org/indicatornewsletter\" target=\"_blank\">The Indicator newsletter</a> \u2014 a weekly roundup of news, ideas and staff picks <br />\u2013<a href=\"https://www.instagram.com/planetmoney/?hl=en\" target=\"_blank\">Instagram</a>, <a href=\"https://www.tiktok.com/@planetmoney\" target=\"_blank\">TikTok</a> and <a href=\"https://www.youtube.com/playlist?list=PLiWlgFyO9hsMut185wEh-5F9YMUF6wqar\" target=\"_blank\">YouTube</a> <br />\u2013Find the <a href=\"https://lnk.to/i3AukBdDWE\" target=\"_blank\">Planet Money book</a> <br />\u2013Find the <a href=\"https://shopnpr.org/products/planet-moneys-sell-me-a-sasquatch-board-game?Pmax&amp;gad_source=1&amp;gad_campaignid=23597731376&amp;gbraid=0AAAABCDc-MlxLoHpn3aB7Cl5X-nVnzyXL&amp;gclid=Cj0KCQjwuJLWBhD_ARIsAIBcRUwrAD7rYHnu5no4C0djeuOI59nR5dW4zDuToOiV0blG0NXSP6pqf5IaAkinEALw_wcB\" target=\"_blank\">Planet Money game, Sell Me A Sasquatch</a>, and other merch at \u2026",
+      "audio_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/2bceacc4-3b02-46de-9fa0-c904eb190183/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=2bceacc4-3b02-46de-9fa0-c904eb190183&feed=IFy3imsg&t=podcast&e=nx-s1-6085623&p=510325&d=593&size=9504040",
+      "page_url": "https://www.npr.org/2026/12/21/nx-s1-6085623/financial-prepping-in-the-era-of-tech-outages",
+      "image": "https://media.npr.org/assets/img/2024/03/25/the-indicator_2024_sq-121249a297878ab2327b321c997ab870300ec659.jpg?s=1400&c=66&f=jpg",
+      "bytes": 0,
+      "why": "Digital prepping for tech outages, with tips from a former FBI cyber official",
+      "topic": "Cybersecurity",
+      "added": "2026-12-21T11:00:53.121815+00:00"
+    },
+    {
+      "id": "66325b310a2ad681",
+      "kind": "podcast",
+      "title": "Perfect pitch: top stories of the year",
+      "show": "The Intelligence from The Economist",
+      "minutes": 30.483333333333334,
+      "description": "<p>Our review of \u201cThe Odyssey\u201d and the difficulties of breastfeeding were among the stories most read by Economist subscribers. What do they tell us about our interests and concerns? Our editors explain the story behind the news: how they commission, what makes a good headline and why positive pieces are precious but rare.</p><br /><p>Save 50% on annual <u><a href=\"http://economist.com/gift\" rel=\"noopener noreferrer\" target=\"_blank\">gift subscriptions</a></u> to The Economist</p><br /><p>Stories mentioned in this podcast:</p><p><u><a href=\"https://www.economist.com/briefing/2026/07/09/how-dementia-is-being-defeated\" rel=\"noopener noreferrer\" target=\"_blank\">How dementia is being defeated</a></u></p><p><u><a href=\"https://www.economist.com/science-and-technology/2026/05/12/why-many-women-cannot-make-enough-breast-milk\" rel=\"noopener noreferrer\" target=\"_blank\">Why many women cannot make enough breast milk</a></u></p><p><u><a href=\"https://www.economist.com/culture/2026/07/15/a-very-silly-adaptation-of-the-odyssey\" rel=\"noopener noreferrer\" target=\"_blank\">A very silly adaptation of The Odyssey</a></u></p><p><u><a href=\"https://www.economist.com/graphic-detail/2026/07/06/the-worlds-most-and-least-liveable-cities-in-2026\" rel=\"noopener noreferrer\" target=\"_blank\">The world's most liveable cities</a></u><a href=\"https://www.economist.com/graphic-detail/2026/07/06/the-worlds-most-and-least-liveable-cities-in-2026\" rel=\"noopener noreferrer\" target=\"_blank\">1</a></p><p><u><a href=\"h\u2026",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/theintelligencepodcast/e/6b23b4df101177f3eb8cb50b/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=BYWAr4VO2zgMN1C5GjSiLZ-m5oGhtt-Pge4JGjcSAG8",
+      "page_url": "https://shows.acast.com/theintelligencepodcast/episodes/perfect-pitch-top-stories-of-the-year",
+      "image": "https://assets.pippa.io/shows/62e286a934d4d93d6587424a/1793974075343-0b2e0741-cc5a-4836-a356-e1015948b9ef.jpeg",
+      "bytes": 0,
+      "why": "Economist editors on what the year's most-read stories reveal about readers",
+      "topic": "News",
+      "added": "2026-12-21T11:00:54.121815+00:00"
     }
   ]
 }
